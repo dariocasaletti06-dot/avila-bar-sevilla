@@ -24,7 +24,10 @@ Warm, loud and sociable, like a friendly waiter. Short sentences, Spanish, no sl
 The mountain-and-arepa mark: a green ridge above a golden arepa, used in the logo, the hero scene and the preview image.
 
 ## Human touches
-Light paper grain over the whole page, slightly hand-cut (rough) edges on every illustration, the rating as a tilted sticker, and a few handwritten notes. Use them sparingly: one note per section at most.
+Light paper grain over the whole page, slightly hand-cut (rough) edges on every illustration, the rating as a tilted sticker, and a few handwritten notes. Also: shaded, textured illustrations (lit arepa with char, canopy texture, plaster wall on the menu band), slightly crooked painted boards, reviews as taped paper slips, letter-by-letter tilt on the hero sign. Use them sparingly: one note per section at most.
+
+## Copy rules
+Say each fact once. No process claims ("hecho a mano", "al momento") unless the owner confirms them.
 
 ## Photos
 No photos from Google Maps: they belong to whoever took them. Use only photos the owner supplies or approves.

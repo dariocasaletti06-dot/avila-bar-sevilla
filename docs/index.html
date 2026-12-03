@@ -13,14 +13,16 @@
 <meta property="og:title" content="Ávila Bar · Cocina venezolana en Sevilla">
 <meta property="og:description" content="Arepas, patacones, empanadas y cachapas en C. Victoria Kent, 3 (Sevilla). 4,9 en Google con 5.485 reseñas.">
 <meta property="og:url" content="https://dariocasaletti06-dot.github.io/avila-bar-sevilla/">
-<meta property="og:image" content="https://dariocasaletti06-dot.github.io/avila-bar-sevilla/og.png">
+<meta property="og:image" content="https://dariocasaletti06-dot.github.io/avila-bar-sevilla/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Ávila Bar: una arepa frente a la silueta de una montaña verde">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230d4a3a'/%3E%3Cpath d='M8 44 24 22l8 9 7-7 17 20Z' fill='%2337a374'/%3E%3Cellipse cx='32' cy='46' rx='20' ry='7' fill='%23f6c23e'/%3E%3Cpath d='M12 44h40' stroke='%23f0533a' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Gochi+Hand&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Ávila Bar","url":"https://dariocasaletti06-dot.github.io/avila-bar-sevilla/","image":"https://dariocasaletti06-dot.github.io/avila-bar-sevilla/og.png","servesCuisine":"Venezolana","priceRange":"10–20 €","telephone":"+34641552438","address":{"@type":"PostalAddress","streetAddress":"C. Victoria Kent, 3, Loc 3B y 4A","postalCode":"41008","addressLocality":"Sevilla","addressCountry":"ES"},"geo":{"@type":"GeoCoordinates","latitude":37.4148998,"longitude":-5.9748147},"hasMap":"https://www.google.com/maps/place/?q=%C3%81VILA+BAR+Sevilla","acceptsReservations":false}</script>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lilita+One&amp;family=Gochi+Hand&amp;family=Figtree:wght@400;600;800&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&amp;family=Gochi+Hand&amp;family=Figtree:wght@400;600;800&amp;display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&amp;family=Gochi+Hand&amp;family=Figtree:wght@400;600;800&amp;display=swap"></noscript>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Ávila Bar","url":"https://dariocasaletti06-dot.github.io/avila-bar-sevilla/","image":"https://dariocasaletti06-dot.github.io/avila-bar-sevilla/og.jpg","servesCuisine":"Venezolana","priceRange":"10–20 €","telephone":"+34641552438","address":{"@type":"PostalAddress","streetAddress":"C. Victoria Kent, 3, Loc 3B y 4A","postalCode":"41008","addressLocality":"Sevilla","addressCountry":"ES"},"geo":{"@type":"GeoCoordinates","latitude":37.4148998,"longitude":-5.9748147},"hasMap":"https://www.google.com/maps/place/?q=%C3%81VILA+BAR+Sevilla","acceptsReservations":false}</script>
 <style>
 /* Brand tokens: see BRAND.md. Illustration fills inside SVG artwork are the only literal colours. */
 :root{
@@ -28,7 +30,7 @@
  --c-yellow:#f6c23e;--c-yellow-deep:#c9921a;--c-yellow-soft:#fbe3a0;
  --c-coral:#c8381f;--c-coral-deep:#8f2412;
  --c-paper:#fffdf6;--c-ink:#172019;--c-muted:#4f5a53;--c-line:#e6dfca;--c-white:#fff;
- --c-veil:rgba(13,74,58,.94);--c-glass:rgba(255,255,255,.08);--c-glass-line:rgba(255,255,255,.2);
+ --c-slip:#fffaf0;--c-tape:rgba(246,194,62,.62);--c-veil:rgba(13,74,58,.94);--c-glass:rgba(255,255,255,.08);--c-glass-line:rgba(255,255,255,.2);
  --f-display:"Lilita One",Figtree,system-ui,sans-serif;--f-hand:"Gochi Hand","Comic Sans MS",cursive;--fs-hand:clamp(20px,2.2vw,26px);--f-body:Figtree,system-ui,sans-serif;
  --fs-hero:clamp(68px,13vw,148px);--fs-h2:clamp(34px,5vw,52px);--fs-h3:clamp(26px,3vw,34px);--fs-h4:24px;
  --fs-quote:clamp(26px,3.4vw,40px);--fs-lead:19px;--fs-body:17px;--fs-small:14px;--fs-tag:13px;
@@ -60,6 +62,7 @@ nav.on{background:var(--c-veil);backdrop-filter:blur(8px);box-shadow:0 2px 16px 
 .links{display:flex;gap:4px;align-items:center}
 .links a{color:var(--c-white);text-decoration:none;font-weight:600;padding:10px 12px;border-radius:10px;transition:background var(--t-ui) var(--ease)}
 .links a:not(.btn):hover{background:var(--c-glass)}
+.links a.btn{color:var(--c-green)}
 .links .btn{padding:0 18px;min-height:44px;margin-left:6px}
 @media(max-width:760px){.links a:not(.btn){display:none}.links .btn{font-size:15px}}
 /* hero: product-shot-led */
@@ -71,8 +74,10 @@ nav.on{background:var(--c-veil);backdrop-filter:blur(8px);box-shadow:0 2px 16px 
 .arepa{position:absolute;left:0;right:0;margin:0 auto;bottom:-3%;width:min(78vw,520px);will-change:transform}
 .arepa svg{width:100%;height:auto;display:block;filter:drop-shadow(0 24px 30px rgba(0,0,0,.35))}
 .copy{position:relative;z-index:3;text-align:center;padding:clamp(104px,15vh,150px) 18px 0;max-width:900px;margin:0 auto}
-.copy h1{font-size:var(--fs-hero);text-shadow:0 5px 0 rgba(0,0,0,.18)}
-.copy h1 span{color:var(--c-yellow)}
+.copy h1{font-size:var(--fs-hero);letter-spacing:.01em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sign i{display:inline-block;font-style:normal;transform:translateY(var(--y)) rotate(var(--r));text-shadow:3px 5px 0 var(--c-night)}
+.sign .y{color:var(--c-yellow)}
 .tag{font-size:clamp(18px,2.4vw,23px);font-weight:600;margin:10px 0 18px}
 .meta{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s-1) 18px;font-weight:600;font-size:15.5px;margin:0 0 var(--s-3)}
 .meta b{color:var(--c-yellow-soft)}
@@ -92,18 +97,24 @@ nav.on{background:var(--c-veil);backdrop-filter:blur(8px);box-shadow:0 2px 16px 
 .chips li{display:flex;align-items:center;gap:var(--s-1);border:2px solid var(--c-green);border-radius:var(--r-pill);padding:var(--s-1) var(--s-2);font-weight:700;color:var(--c-green);font-size:15.5px}
 .chips svg{width:18px;height:18px}
 .stat{background:var(--c-green);color:var(--c-white);border-radius:var(--r-lg);padding:34px}
-.stat .big{font-family:var(--f-display);font-size:clamp(78px,11vw,120px);line-height:.9;color:var(--c-yellow)}
+.stat h3{color:var(--c-yellow);font-size:clamp(28px,3vw,34px);transform:rotate(-2deg);margin-bottom:var(--s-2)}
+.ways{list-style:none;margin:0;padding:0}
+.ways li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:12px 0;border-bottom:1px dashed var(--c-glass-line)}
+.ways b{font-family:var(--f-display);font-weight:400;font-size:26px}
+.ways span{opacity:.9}
+.lgbt{display:inline-flex;align-items:center;gap:var(--s-1);font-weight:700;color:var(--c-green);margin-top:var(--s-3)!important}
+.lgbt svg{width:20px;height:20px}
 .stars{display:flex;gap:4px;margin:12px 0 10px}.stars svg{width:28px;height:28px}
 .stat small{display:block;opacity:.85;font-size:13.5px;margin-top:14px}
-.stat .price{margin-top:20px;padding-top:18px;border-top:1px dashed var(--c-glass-line);font-weight:700;font-size:18px}
+.stat .price{margin:18px 0 0;font-weight:700;font-size:18px}
 @media(max-width:820px){.about{grid-template-columns:1fr}}
 /* menu: a painted menu board, two featured dishes then a list */
-.menu{background:var(--c-yellow);position:relative;overflow:hidden;isolation:isolate}
+.menu{background:radial-gradient(ellipse at 50% 35%,transparent 40%,rgba(150,90,10,.22) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='500' viewBox='0 0 500 500' preserveAspectRatio='none'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .02' numOctaves='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55  0 0 0 0 .36  0 0 0 0 .05  .75 0 0 0 -.36'/%3E%3C/filter%3E%3Crect width='500' height='500' filter='url(%23p)'/%3E%3C/svg%3E"),var(--c-yellow);background-size:100% 100%,100% 100%;position:relative;overflow:hidden;isolation:isolate}
 .menu h2{color:var(--c-green)}
 .lead{max-width:60ch;margin:14px 0 var(--s-4);font-size:18px}
 .kern{position:absolute;z-index:-1;will-change:transform;pointer-events:none}
 .feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-3)}
-.dish{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:var(--s-3);background:var(--c-green);color:var(--c-white);border-radius:var(--r-lg);padding:var(--s-3) var(--s-4) var(--s-3) var(--s-3)}
+.dish{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:var(--s-3);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='b'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004 .25' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 .1  0 0 0 0 .07  0 0 0 .5 -.12'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23b)'/%3E%3C/svg%3E"),var(--c-green);box-shadow:inset 0 0 0 3px rgba(255,255,255,.08),inset 0 -6px 0 rgba(0,0,0,.18),0 10px 18px rgba(80,50,0,.28);transform:rotate(-.6deg);color:var(--c-white);border-radius:var(--r-lg);padding:var(--s-3) var(--s-4) var(--s-3) var(--s-3)}
 .dish svg{width:100%;height:auto;max-height:180px}
 .dish p{margin:var(--s-1) 0 0;opacity:.9}
 .pop{display:inline-block;background:var(--c-coral);color:var(--c-white);font-weight:800;font-size:var(--fs-tag);padding:3px 12px;border-radius:var(--r-pill);margin-bottom:10px}
@@ -114,18 +125,24 @@ nav.on{background:var(--c-veil);backdrop-filter:blur(8px);box-shadow:0 2px 16px 
 .list p{margin:2px 0 0;font-size:16px}
 .also{margin-top:var(--s-4);font-weight:600}
 .also span{display:inline-block;background:var(--c-yellow-soft);border-radius:var(--r-pill);padding:4px 14px;margin:4px 4px 0 0;font-weight:700;color:var(--c-green)}
+.dish+.dish{transform:rotate(.5deg)}
 @media(max-width:960px){.feat{grid-template-columns:1fr}}
 @media(max-width:700px){.list{grid-template-columns:1fr}.dish{grid-template-columns:1fr;padding:var(--s-3)}.dish svg{max-height:140px}}
 /* reviews: one big pull quote, two quiet ones */
+.avg{margin:10px 0 0;font-size:18px;color:var(--c-muted)}
 .pull{margin:var(--s-4) 0 0;max-width:900px}
 .pull p{font-family:var(--f-display);font-size:var(--fs-quote);line-height:1.15;color:var(--c-green);margin:0;text-wrap:balance}
 .pull p::before{content:"“";color:var(--c-coral)}.pull p::after{content:"”";color:var(--c-coral)}
 .who{display:block;margin-top:var(--s-2);font-weight:800;color:var(--c-green);font-style:normal}
 .who small{display:block;font-weight:600;color:var(--c-muted);font-size:var(--fs-small)}
-.quiet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-5);margin-top:var(--s-5);border-top:2px solid var(--c-line);padding-top:var(--s-4)}
+.quiet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-5);margin-top:var(--s-5);align-items:start}
+.quiet figure{position:relative;background:linear-gradient(175deg,rgba(255,255,255,.7),transparent 40%),var(--c-slip);padding:var(--s-4) var(--s-4) var(--s-3);box-shadow:0 1px 1px rgba(60,40,0,.08),0 12px 22px -8px rgba(60,40,0,.25);transform:rotate(-1.2deg);border-radius:2px 3px 2px 6px}
+.quiet figure:nth-child(2){transform:rotate(1.4deg);margin-top:22px}
+.quiet figure::before{content:"";position:absolute;top:-14px;left:50%;width:116px;height:30px;background:var(--c-tape);transform:translateX(-50%) rotate(-3deg);clip-path:polygon(0 8%,4% 0,9% 10%,14% 2%,86% 0,92% 9%,97% 1%,100% 12%,98% 92%,93% 100%,88% 90%,12% 100%,6% 91%,2% 100%)}
+.quiet figure:nth-child(2)::before{transform:translateX(-40%) rotate(4deg)}
 .quiet blockquote{margin:0}.quiet p{margin:0;font-size:18px}
 .src{margin-top:var(--s-3);font-size:var(--fs-small);color:var(--c-muted)}
-@media(max-width:760px){.quiet{grid-template-columns:1fr;gap:var(--s-4)}}
+@media(max-width:760px){.quiet{grid-template-columns:1fr;gap:var(--s-5)}.quiet figure{padding:var(--s-4) var(--s-3) var(--s-3)}}
 /* visit */
 .visit{background:var(--c-green);color:var(--c-white)}
 .vgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);margin-top:36px}
@@ -142,6 +159,7 @@ nav.on{background:var(--c-veil);backdrop-filter:blur(8px);box-shadow:0 2px 16px 
 .addr address small{display:block;font-weight:600;color:var(--c-muted);font-size:var(--fs-small)}
 .addr :focus-visible{outline-color:var(--c-coral)}
 @media(max-width:820px){.vgrid{grid-template-columns:1fr}}
+@media(max-width:600px){.mapcard{min-height:560px}nav.on .links .btn{display:none}}
 footer.site{background:var(--c-night);color:#d7e6dd;padding:48px var(--s-edge) 36px}
 .fgrid{display:flex;flex-wrap:wrap;gap:28px 56px;justify-content:space-between;align-items:flex-start}
 .fgrid a{color:var(--c-white);font-weight:700}
@@ -150,7 +168,7 @@ footer.site{background:var(--c-night);color:#d7e6dd;padding:48px var(--s-edge) 3
 
 /* human touches: paper grain, hand-cut edges, handwritten notes */
 body::before{content:"";position:fixed;inset:0;z-index:40;pointer-events:none;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
-.layer svg,.dish svg,.list svg{filter:url(#rough)}
+.layer svg{filter:url(#rough)}.dish svg,.list svg{filter:url(#rough) url(#dishTex)}
 .arepa svg{filter:url(#rough) drop-shadow(0 24px 30px rgba(0,0,0,.35))}
 .hand{font-family:var(--f-hand);font-size:var(--fs-hand);line-height:1.15;font-weight:400}
 .sticker{position:absolute;right:clamp(-10px,4vw,60px);top:clamp(70px,11vh,110px);width:132px;aspect-ratio:1;border-radius:50%;background:var(--c-yellow);color:var(--c-green);display:grid;place-content:center;text-align:center;transform:rotate(-9deg);box-shadow:0 6px 0 var(--c-yellow-deep),0 14px 24px rgba(0,0,0,.25);z-index:4;text-decoration:none;transition:transform var(--t-ui) var(--ease)}
@@ -165,16 +183,27 @@ body::before{content:"";position:fixed;inset:0;z-index:40;pointer-events:none;op
 .pop{font-family:var(--f-hand);font-size:17px;font-weight:400;transform:rotate(-4deg);padding:2px 14px}
 @media(max-width:900px){.note-arrow{display:none}}
 @media(max-width:600px){.sticker{width:96px;right:14px;top:418px}.sticker b{font-size:32px}.sticker span{font-size:14px}}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.b-l{background:transparent;color:var(--c-green);border:2px solid var(--c-green);font:inherit;font-weight:800;cursor:pointer}
+.b-l.ok{background:var(--c-green);color:var(--c-white)}
+.mbar{display:none}
+@media(max-width:600px){.mbar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--c-veil);backdrop-filter:blur(8px);transform:translateY(110%);transition:transform var(--t-ui) var(--ease)}.mbar.on{transform:none}.mbar .btn{flex:1;justify-content:center}footer.site{padding-bottom:110px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}[data-depth]{transform:none!important}}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
  <defs>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd977"/><stop offset=".5" stop-color="#f2b33a"/><stop offset="1" stop-color="#c98222"/></linearGradient>
+  <linearGradient id="gAmber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e7a443"/><stop offset="1" stop-color="#a9621a"/></linearGradient>
+  <linearGradient id="gBowl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#082e24"/><stop offset=".45" stop-color="#1b6a52"/><stop offset="1" stop-color="#082e24"/></linearGradient>
+  <filter id="dishTex" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" seed="5" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 .78  0 0 0 0 .72  0 0 0 0 .62  0 0 0 0 1" result="g"/><feBlend in="SourceGraphic" in2="g" mode="multiply" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in"/></filter>
+  <filter id="softS"><feGaussianBlur stdDeviation="4"/></filter>
   <filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter>
   <symbol id="phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1Z"/></symbol>
   <symbol id="pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5Z"/></symbol>
   <symbol id="star" viewBox="0 0 24 24"><path fill="#f6c23e" d="m12 2 3 6.6 7.2.7-5.4 4.8 1.6 7.1L12 17.5l-6.4 3.7 1.6-7.1L1.8 9.3 9 8.6Z"/></symbol>
+  <symbol id="copyi" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M9 9h10v12H9zM5 15H4V3h11v1"/></symbol>
   <symbol id="check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7"/></symbol>
   <symbol id="mark" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#f6c23e"/><path d="M6 42 23 20l8 10 8-8 19 20Z" fill="#0d4a3a"/><path d="m23 20 4 5-4 3-3-3Zm16 2 3 3-3 2-2-2Z" fill="#fff"/><ellipse cx="32" cy="46" rx="21" ry="7" fill="#e9a52c"/><path d="M11 45h42" stroke="#f0533a" stroke-width="3.5" stroke-linecap="round"/></symbol>
  </defs>
@@ -191,40 +220,67 @@ body::before{content:"";position:fixed;inset:0;z-index:40;pointer-events:none;op
 <header class="hero" id="inicio">
  <div class="sun" data-depth="0.12"><div class="sun-i"></div></div>
  <div class="layer far" data-depth="0.3" aria-hidden="true">
-  <svg viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="fr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a8f74"/><stop offset="1" stop-color="#1f6a55"/></linearGradient></defs>
+  <svg viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice"><defs>
+   <linearGradient id="fr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f957a"/><stop offset="1" stop-color="#1f6a55"/></linearGradient>
+   <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd9a0" stop-opacity="0"/><stop offset=".6" stop-color="#ffd9a0" stop-opacity=".28"/><stop offset="1" stop-color="#ffd9a0" stop-opacity="0"/></linearGradient>
+   <filter id="cloud"><feGaussianBlur stdDeviation="6"/></filter>
+   <filter id="forest" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".07" numOctaves="4" seed="8"/><feColorMatrix values="0 0 0 0 .03  0 0 0 0 .16  0 0 0 0 .1  0 0 0 -3.4 1.9"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+  </defs>
+   <g fill="#ffe2b8" opacity=".3" filter="url(#cloud)"><ellipse cx="260" cy="40" rx="120" ry="14"/><ellipse cx="330" cy="30" rx="70" ry="12"/><ellipse cx="1120" cy="60" rx="150" ry="13"/><ellipse cx="1200" cy="50" rx="80" ry="11"/></g>
+   <path fill="#6aa592" opacity=".55" d="M0 230C140 200 260 150 400 140s200 30 300 0 200-70 330-40 260 60 410 70V420H0Z"/>
    <path fill="url(#fr)" d="M0 300 C120 250 210 170 330 150 S520 120 610 70 C680 30 740 40 800 80 S930 150 1010 130 1180 60 1270 120 1400 210 1440 220V420H0Z"/>
-   <path fill="#5fb08f" opacity=".5" d="M610 70c70-40 130-30 190 10-50-5-90 10-130 40-20-25-40-40-60-50Z"/>
+   <path fill="#fff" filter="url(#forest)" opacity=".7" d="M0 300 C120 250 210 170 330 150 S520 120 610 70 C680 30 740 40 800 80 S930 150 1010 130 1180 60 1270 120 1400 210 1440 220V420H0Z"/>
+   <path fill="none" stroke="#ffcf8a" stroke-opacity=".35" stroke-width="3" d="M330 150S520 120 610 70C680 30 740 40 800 80"/>
+   <path fill="#5fb08f" opacity=".45" d="M610 70c70-40 130-30 190 10-50-5-90 10-130 40-20-25-40-40-60-50Z"/>
+   <rect y="250" width="1440" height="120" fill="url(#mist)"/>
   </svg>
  </div>
  <div class="layer near" data-depth="0.55" aria-hidden="true">
   <svg viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice">
-   <path fill="#0d4a3a" d="M0 170C160 120 260 180 420 150S700 60 860 110s300 100 420 60 160-40 160-40V360H0Z"/>
+   <path fill="#0d4a3a" d="M0 170C160 120 260 180 420 150S700 60 860 110s300 100 420 60 160-40 160-40V360H0Z"/><path fill="#fff" filter="url(#forest)" opacity=".6" d="M0 170C160 120 260 180 420 150S700 60 860 110s300 100 420 60 160-40 160-40V360H0Z"/><path fill="none" stroke="#e7a15a" stroke-opacity=".45" stroke-width="3" d="M0 170C160 120 260 180 420 150S700 60 860 110"/>
    <g fill="#0a3a2e"><path d="M60 360c10-120 40-190 110-240-40 70-60 140-60 240Z"/><path d="M120 150c-60-10-110 10-140 40 50-10 90-12 140-40Zm0 0c-10-50 10-100 60-120-20 40-30 80-60 120Zm0 0c50-30 110-30 150 0-50 0-100 5-150 0Z"/>
     <path d="M1360 360c-10-130-40-200-100-250 30 70 50 150 50 250Z"/><path d="M1270 120c50-20 110-10 150 30-50-15-100-18-150-30Zm0 0c0-50-30-90-80-100 30 40 50 70 80 100Zm0 0c-50-20-110-10-140 25 50-10 95-15 140-25Z"/></g>
   </svg>
  </div>
  <div class="arepa" data-depth="-0.16" aria-hidden="true">
-  <svg viewBox="0 0 520 300" style="overflow:visible">
-   <ellipse cx="260" cy="268" rx="230" ry="26" fill="#000" opacity=".22"/>
-   <path d="M40 200c0-30 100-52 220-52s220 22 220 52v20c0 30-100 48-220 48S40 250 40 220Z" fill="#d98c1f"/>
-   <path d="M40 200c0-30 100-52 220-52s220 22 220 52c0 26-100 44-220 44S40 226 40 200Z" fill="#f2b33a"/>
-   <g><path d="M52 170c40-30 140-44 208-44s170 12 210 44c-30 14-110 26-210 26S80 184 52 170Z" fill="#3b2418"/>
-    <circle cx="120" cy="164" r="16" fill="#6b3c22"/><circle cx="150" cy="150" r="12" fill="#8a4a26"/><circle cx="380" cy="158" r="15" fill="#6b3c22"/>
-    <path d="M180 150c20-14 60-16 80-4-22 10-56 12-80 4Z" fill="#fff4dc"/><path d="M300 148c18-12 52-12 70-2-20 8-50 10-70 2Z" fill="#fff4dc"/>
-    <path d="M220 136c30-22 80-22 110 0-30 10-80 10-110 0Z" fill="#7cbf4a"/><path d="M232 134c24-14 60-14 86 0" stroke="#c7e88f" stroke-width="5" fill="none"/>
-    <path d="M90 176c20-6 40-6 60 0" stroke="#c0392b" stroke-width="7" stroke-linecap="round"/><path d="M400 172c18-4 34-4 50 2" stroke="#c0392b" stroke-width="7" stroke-linecap="round"/></g>
-   <g transform="translate(0 -30) rotate(-11 260 110)"><path d="M48 112c0-32 96-58 212-58s212 26 212 58v18c0 28-96 46-212 46S48 158 48 130Z" fill="#d98c1f"/>
-    <path d="M48 112c0-32 96-58 212-58s212 26 212 58c0 24-96 42-212 42S48 136 48 112Z" fill="#f6c23e"/>
-    <path d="M90 92c40-18 110-26 170-26" stroke="#ffe7a3" stroke-width="10" stroke-linecap="round" fill="none"/>
-    <g fill="#9c5a14" opacity=".75"><ellipse cx="160" cy="104" rx="16" ry="6"/><ellipse cx="300" cy="86" rx="20" ry="7"/><ellipse cx="380" cy="116" rx="14" ry="5"/><ellipse cx="230" cy="128" rx="12" ry="4"/></g></g>
+  <svg viewBox="0 0 520 330" style="overflow:visible">
+   <defs>
+    <linearGradient id="aBody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4c766"/><stop offset=".55" stop-color="#dc9a36"/><stop offset="1" stop-color="#a8641c"/></linearGradient>
+    <radialGradient id="aLid" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffe6a6"/><stop offset=".45" stop-color="#f1bd57"/><stop offset="1" stop-color="#c47e26"/></radialGradient>
+    <linearGradient id="aCrumb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3cf"/><stop offset="1" stop-color="#efd394"/></linearGradient>
+    <linearGradient id="aAvo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d6e98a"/><stop offset=".6" stop-color="#8fbf45"/><stop offset="1" stop-color="#3f7a2a"/></linearGradient>
+    <linearGradient id="steam" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <filter id="char" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".055" numOctaves="3" seed="11"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .22  0 0 0 0 .07  0 0 0 -5 2.05"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+    <filter id="speck" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="1" seed="3"/><feColorMatrix values="0 0 0 0 .55  0 0 0 0 .35  0 0 0 0 .1  0 0 0 -9 4.2"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="9"/></filter>
+   </defs>
+   <ellipse cx="262" cy="292" rx="236" ry="24" fill="#000" opacity=".35" filter="url(#soft)"/>
+   <g fill="none" stroke="url(#steam)" stroke-width="9" stroke-linecap="round"><path d="M200 44c-16-22 14-34 0-58"/><path d="M262 30c-18-26 16-40 0-68"/><path d="M326 48c-14-20 12-30 0-52"/></g>
+   <path d="M38 214c0-32 100-56 222-56s222 24 222 56v24c0 32-100 52-222 52S38 270 38 238Z" fill="url(#aBody)"/>
+   <path d="M38 214c0-32 100-56 222-56s222 24 222 56v24c0 32-100 52-222 52S38 270 38 238Z" fill="#fff" filter="url(#char)" opacity=".9"/>
+   <path d="M44 210c4-26 104-46 216-46s212 20 216 46c-10 22-104 36-216 36S54 232 44 210Z" fill="url(#aCrumb)"/>
+   <path d="M44 210c4-26 104-46 216-46s212 20 216 46c-10 22-104 36-216 36S54 232 44 210Z" fill="#fff" filter="url(#speck)" opacity=".6"/>
+   <path d="M60 196c38-34 136-48 200-48s166 12 206 48c-34 16-112 28-206 28S92 212 60 196Z" fill="#4a2615"/>
+   <g fill="none" stroke-linecap="round" stroke-width="5"><path d="M80 194c30-14 70-20 110-18" stroke="#6e3a1e"/><path d="M110 204c40-10 90-12 130-6" stroke="#8a4a26"/><path d="M270 192c40-6 90-2 130 10" stroke="#6e3a1e"/><path d="M300 206c40-2 80 2 120 0" stroke="#9a5a2e"/><path d="M180 200c30-6 70-6 100 0" stroke="#5a2e18"/><path d="M90 184c24-8 50-10 76-8" stroke="#a5653a"/><path d="M360 186c22 2 44 8 64 16" stroke="#a5653a"/></g>
+   <g><g stroke="#2f5a1e" stroke-width="3"><path d="M150 176c28-30 80-36 104-14-30 14-70 22-104 14Z" fill="url(#aAvo)"/><path d="M196 170c30-28 84-30 104-6-30 12-72 18-104 6Z" fill="url(#aAvo)"/><path d="M246 168c30-24 80-22 96 4-30 10-68 12-96-4Z" fill="url(#aAvo)"/></g><path d="M160 172c26-20 66-24 88-12M206 166c26-20 66-20 88-4M256 164c26-16 62-14 80 4" stroke="#e9f3b0" stroke-width="3" fill="none" opacity=".8"/></g>
+   <g fill="#fffaf0"><path d="M118 186c10-8 26-8 34 0-10 6-24 6-34 0Z"/><path d="M344 184c10-8 26-6 32 2-10 4-24 4-32-2Z"/><rect x="232" y="186" width="20" height="10" rx="3" transform="rotate(-8 242 191)"/><rect x="300" y="190" width="16" height="9" rx="3" transform="rotate(10 308 194)"/><rect x="176" y="190" width="14" height="8" rx="3"/></g>
+   <g stroke="#c0392b" stroke-width="7" stroke-linecap="round" fill="none"><path d="M88 196c18-6 36-6 54 0"/><path d="M396 196c16-4 32-2 48 4"/></g>
+   <g transform="translate(0 -34) rotate(-11 260 110)">
+    <path d="M46 116c0-34 96-60 214-60s214 26 214 60v22c0 30-96 48-214 48S46 168 46 138Z" fill="url(#aBody)"/>
+    <path d="M46 116c0-34 96-60 214-60s214 26 214 60c0 26-96 44-214 44S46 142 46 116Z" fill="url(#aLid)"/>
+    <path d="M46 116c0-34 96-60 214-60s214 26 214 60c0 26-96 44-214 44S46 142 46 116Z" fill="#fff" filter="url(#char)"/>
+    <path d="M46 116c0-34 96-60 214-60s214 26 214 60c0 26-96 44-214 44S46 142 46 116Z" fill="#fff" filter="url(#speck)" opacity=".5"/>
+    <path d="M96 92c40-20 110-28 168-28" stroke="#fff3cf" stroke-width="9" stroke-linecap="round" fill="none" opacity=".7"/>
+    <path d="M52 134c40 22 130 30 208 30s170-8 208-30" stroke="#8a4f17" stroke-width="3" fill="none" opacity=".5"/>
+   </g>
   </svg>
  </div>
- <a class="sticker" href="#opiniones" aria-label="4,9 de 5 en Google, 5.485 reseñas"><b>4,9</b><span>en Google<br>5.485 reseñas</span></a>
- <p class="note-arrow hand" aria-hidden="true">la arepa,<br>lo más pedido<svg viewBox="0 0 70 60"><path d="M8 6c18 4 36 18 30 40m0 0-9-8m9 8 7-10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></p>
+ <a class="sticker" href="#opiniones"><b>4,9</b><span>en Google<br>5.485 reseñas</span></a>
+ <p class="note-arrow hand" aria-hidden="true">la arepa,<br>de lo más pedido<svg viewBox="0 0 70 60"><path d="M8 6c18 4 36 18 30 40m0 0-9-8m9 8 7-10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></p>
  <div class="copy">
-  <h1>Ávila <span>Bar</span></h1>
+  <h1><span class="sr">Ávila Bar</span><span class="sign" aria-hidden="true"><i style="--r:-4deg;--y:2px">Á</i><i style="--r:2deg;--y:-1px">v</i><i style="--r:-2deg;--y:1px">i</i><i style="--r:3deg;--y:0px">l</i><i style="--r:-1deg;--y:2px">a</i> <span class="y"><i style="--r:3deg;--y:-1px">B</i><i style="--r:-2deg;--y:2px">a</i><i style="--r:4deg;--y:0px">r</i></span></span></h1>
   <p class="tag">Cocina venezolana en la calle Victoria Kent, Sevilla</p>
-  <p class="meta"><span>10–20 € por persona</span><span>Para comer aquí o llevar</span><span>Cierre a las 00:00</span></p>
+  <p class="meta"><span>10–20 € por persona</span><span>Cierre a las 00:00</span></p>
   <div class="cta">
    <a class="btn b-y" href="tel:+34641552438"><svg aria-hidden="true"><use href="#phone"/></svg>641 55 24 38</a>
    <a class="btn b-o" href="https://www.google.com/maps/dir/?api=1&amp;destination=%C3%81VILA%20BAR%2C%20C.%20Victoria%20Kent%203%2C%2041008%20Sevilla" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#pin"/></svg>Cómo llegar</a>
@@ -238,19 +294,16 @@ body::before{content:"";position:fixed;inset:0;z-index:40;pointer-events:none;op
   <div>
    <h2>Aquí se viene a comer arepas</h2>
    <p>Y cachapas, patacones, empanadas, algún pepito… Es un sitio informal y con mucho color: para cenar sin prisa, picar con amigos o pedir para llevar. Si te apetece algo distinto a las tapas de siempre, ya sabes dónde estamos.</p>
-   <ul class="chips" aria-label="Servicios">
-    <li><svg aria-hidden="true"><use href="#check"/></svg>Para comer aquí</li>
-    <li><svg aria-hidden="true"><use href="#check"/></svg>Para llevar</li>
-    <li><svg aria-hidden="true"><use href="#check"/></svg>Entrega sin contacto</li>
-    <li><svg aria-hidden="true"><use href="#check"/></svg>LGBTQ+ friendly</li>
-   </ul>
+   <p class="lgbt"><svg aria-hidden="true"><use href="#check"/></svg>Sitio LGBTQ+ friendly</p>
   </div>
-  <div class="stat" aria-label="Valoración en Google">
-   <div class="big">4,9</div>
-   <div class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div>
-   <strong>5.485 reseñas en Google Maps</strong>
-   <div class="price">10–20 € por persona</div>
-   <small>Datos de la ficha de Google Maps, diciembre de 2026.</small>
+  <div class="stat">
+   <h3 class="hand">¿Cómo lo quieres?</h3>
+   <ul class="ways">
+    <li><b>Aquí</b><span>en mesa, sin prisa</span></li>
+    <li><b>Para llevar</b><span>recoges y te vas</span></li>
+    <li><b>A domicilio</b><span>con entrega sin contacto</span></li>
+   </ul>
+   <p class="price">Entre 10 y 20 € por persona, más o menos.</p>
   </div>
  </div>
 </section>
@@ -261,8 +314,8 @@ body::before{content:"";position:fixed;inset:0;z-index:40;pointer-events:none;op
  <div class="wrap">
   <h2>Lo que más sale de la plancha</h2>
   <p class="lead">Lo más pedido y lo que más se repite en las reseñas. La carta completa, con precios, la tienes en el local.</p>
-  <div class="feat"><article class="dish"><svg viewBox="0 0 200 120" aria-hidden="true"><ellipse cx="100" cy="104" rx="74" ry="8" fill="#000" opacity=".12"/><path d="M30 78c0-12 32-20 70-20s70 8 70 20v8c0 12-32 18-70 18s-70-6-70-18Z" fill="#d98c1f"/><path d="M34 70c14-10 40-14 66-14s52 4 66 14c-14 6-40 10-66 10s-52-4-66-10Z" fill="#3b2418"/><path d="M70 62c10-6 26-6 34 0-10 4-24 4-34 0Z" fill="#fff4dc"/><path d="M110 60c10-8 28-8 38 0-10 4-28 4-38 0Z" fill="#7cbf4a"/><path d="M32 48c0-12 30-22 68-22s68 10 68 22v6c0 10-30 16-68 16s-68-6-68-16Z" fill="#f6c23e"/><path d="M60 36c14-5 30-7 40-7" stroke="#ffe7a3" stroke-width="5" stroke-linecap="round"/></svg><div><span class="pop">★ popular en Google</span><h3>Arepas</h3><p>Pan de maíz a la plancha, abierto y bien relleno.</p></div></article><article class="dish"><svg viewBox="0 0 200 120" aria-hidden="true"><ellipse cx="100" cy="102" rx="70" ry="8" fill="#000" opacity=".12"/><ellipse cx="100" cy="78" rx="66" ry="22" fill="#c98a24"/><ellipse cx="100" cy="72" rx="66" ry="22" fill="#e9b949"/><g fill="#a76a14" opacity=".6"><path d="M50 70h100M56 60h88M58 82h84" stroke="#a76a14" stroke-width="3"/></g><path d="M64 64c12-8 30-10 40-4-10 8-30 10-40 4Z" fill="#7a3d22"/><path d="M104 58c14-6 30-4 36 4-12 6-28 6-36-4Z" fill="#fff4dc"/><circle cx="88" cy="76" r="7" fill="#c0392b"/><path d="M112 78c8-4 18-4 24 0" stroke="#7cbf4a" stroke-width="6" stroke-linecap="round"/></svg><div><span class="pop">★ popular en Google</span><h3>Patacones</h3><p>Plátano verde aplastado y frito, crujiente, como base para cargar.</p></div></article></div>
-<ul class="list"><li><svg viewBox="0 0 200 120" aria-hidden="true"><ellipse cx="100" cy="104" rx="74" ry="8" fill="#000" opacity=".12"/><path d="M28 96c0-40 32-70 72-70s72 30 72 70Z" fill="#e9a52c"/><path d="M28 96c0-40 32-70 72-70s72 30 72 70c-20 4-124 4-144 0Z" fill="#f6c23e"/><path d="M28 96h144" stroke="#c9861c" stroke-width="8" stroke-dasharray="6 6" stroke-linecap="round"/><path d="M64 50c10-10 24-14 36-14" stroke="#ffe7a3" stroke-width="6" stroke-linecap="round" fill="none"/></svg><div><h4>Empanadas</h4><p>Masa de maíz dorada, cerrada a mano y frita al momento.</p></div></li><li><svg viewBox="0 0 200 120" aria-hidden="true"><ellipse cx="100" cy="104" rx="76" ry="8" fill="#000" opacity=".12"/><path d="M26 92c10-46 50-70 100-62 30 5 46 26 48 62Z" fill="#f2b33a"/><path d="M30 92c4-14 20-22 40-22h104v22Z" fill="#fff6e0"/><path d="M26 92c10-46 50-70 100-62" stroke="#c9861c" stroke-width="4" fill="none"/><g fill="#d98c1f" opacity=".7"><circle cx="80" cy="52" r="4"/><circle cx="110" cy="44" r="5"/><circle cx="140" cy="56" r="4"/><circle cx="96" cy="66" r="3"/></g></svg><div><h4>Cachapas</h4><p>Tortita dulce de maíz tierno, doblada sobre queso.</p></div></li><li><svg viewBox="0 0 200 120" aria-hidden="true"><ellipse cx="100" cy="104" rx="84" ry="8" fill="#000" opacity=".12"/><rect x="16" y="64" width="168" height="30" rx="15" fill="#d98c1f"/><path d="M20 66c30-8 130-8 160 0v10H20Z" fill="#6b3c22"/><path d="M26 62c40 6 110 6 148 0" stroke="#7cbf4a" stroke-width="7" stroke-linecap="round"/><path d="M40 60c30 4 90 4 120 0" stroke="#fff4dc" stroke-width="5" stroke-linecap="round" stroke-dasharray="14 10"/><rect x="16" y="34" width="168" height="28" rx="14" fill="#f2b33a"/><g fill="#fff3d0"><ellipse cx="60" cy="42" rx="5" ry="2"/><ellipse cx="100" cy="40" rx="5" ry="2"/><ellipse cx="140" cy="43" rx="5" ry="2"/></g></svg><div><h4>Pepito mixto</h4><p>Bocadillo generoso de carnes a la plancha; hay versión grande.</p></div></li><li><svg viewBox="0 0 200 120" aria-hidden="true"><ellipse cx="100" cy="106" rx="72" ry="7" fill="#000" opacity=".12"/><path d="M30 60h140c0 30-30 46-70 46S30 90 30 60Z" fill="#0d4a3a"/><ellipse cx="100" cy="60" rx="70" ry="14" fill="#e6b85c"/><circle cx="74" cy="58" r="8" fill="#f6d58a"/><path d="M104 54c10-4 20-2 26 4-8 4-18 4-26-4Z" fill="#7cbf4a"/><rect x="90" y="56" width="16" height="10" rx="4" fill="#fff4dc"/><path d="M78 40c-6-8 6-12 0-20M100 38c-6-8 6-12 0-20M122 40c-6-8 6-12 0-20" stroke="#5b665f" stroke-width="3" fill="none" stroke-linecap="round" opacity=".5"/></svg><div><h4>Sancocho</h4><p>Sopa contundente y casera, de las que reconfortan.</p></div></li></ul>
+  <div class="feat"><article class="dish"><svg viewBox="0 0 200 120" aria-hidden="true"><ellipse cx="100" cy="104" rx="74" ry="8" fill="#000" opacity=".28" filter="url(#softS)"/><path d="M30 78c0-12 32-20 70-20s70 8 70 20v8c0 12-32 18-70 18s-70-6-70-18Z" fill="url(#gAmber)"/><path d="M34 70c14-10 40-14 66-14s52 4 66 14c-14 6-40 10-66 10s-52-4-66-10Z" fill="#3b2418"/><path d="M70 62c10-6 26-6 34 0-10 4-24 4-34 0Z" fill="#fff4dc"/><path d="M110 60c10-8 28-8 38 0-10 4-28 4-38 0Z" fill="#7cbf4a"/><path d="M32 48c0-12 30-22 68-22s68 10 68 22v6c0 10-30 16-68 16s-68-6-68-16Z" fill="url(#gGold)"/><path d="M60 36c14-5 30-7 40-7" stroke="#ffe7a3" stroke-width="5" stroke-linecap="round"/></svg><div><span class="pop">★ popular en Google</span><h3>Arepas</h3><p>Pan de maíz a la plancha, abierto y bien relleno.</p></div></article><article class="dish"><svg viewBox="0 0 200 120" aria-hidden="true"><ellipse cx="100" cy="102" rx="70" ry="8" fill="#000" opacity=".28" filter="url(#softS)"/><ellipse cx="100" cy="78" rx="66" ry="22" fill="url(#gAmber)"/><ellipse cx="100" cy="72" rx="66" ry="22" fill="url(#gGold)"/><g fill="#a76a14" opacity=".6"><path d="M50 70h100M56 60h88M58 82h84" stroke="#a76a14" stroke-width="3"/></g><path d="M64 64c12-8 30-10 40-4-10 8-30 10-40 4Z" fill="#7a3d22"/><path d="M104 58c14-6 30-4 36 4-12 6-28 6-36-4Z" fill="#fff4dc"/><circle cx="88" cy="76" r="7" fill="#c0392b"/><path d="M112 78c8-4 18-4 24 0" stroke="#7cbf4a" stroke-width="6" stroke-linecap="round"/></svg><div><span class="pop">★ popular en Google</span><h3>Patacones</h3><p>Plátano verde aplastado y frito, crujiente, como base para cargar.</p></div></article></div>
+<ul class="list"><li><svg viewBox="0 0 200 120" aria-hidden="true"><ellipse cx="100" cy="104" rx="74" ry="8" fill="#000" opacity=".28" filter="url(#softS)"/><path d="M28 96c0-40 32-70 72-70s72 30 72 70Z" fill="url(#gAmber)"/><path d="M28 96c0-40 32-70 72-70s72 30 72 70c-20 4-124 4-144 0Z" fill="url(#gGold)"/><path d="M28 96h144" stroke="#c9861c" stroke-width="8" stroke-dasharray="6 6" stroke-linecap="round"/><path d="M64 50c10-10 24-14 36-14" stroke="#ffe7a3" stroke-width="6" stroke-linecap="round" fill="none"/></svg><div><h4>Empanadas</h4><p>Masa de maíz dorada y crujiente, con su relleno.</p></div></li><li><svg viewBox="0 0 200 120" aria-hidden="true"><ellipse cx="100" cy="104" rx="76" ry="8" fill="#000" opacity=".28" filter="url(#softS)"/><path d="M26 92c10-46 50-70 100-62 30 5 46 26 48 62Z" fill="url(#gGold)"/><path d="M30 92c4-14 20-22 40-22h104v22Z" fill="#fff6e0"/><path d="M26 92c10-46 50-70 100-62" stroke="#c9861c" stroke-width="4" fill="none"/><g fill="url(#gAmber)" opacity=".7"><circle cx="80" cy="52" r="4"/><circle cx="110" cy="44" r="5"/><circle cx="140" cy="56" r="4"/><circle cx="96" cy="66" r="3"/></g></svg><div><h4>Cachapas</h4><p>Tortita dulce de maíz tierno, doblada sobre queso.</p></div></li><li><svg viewBox="0 0 200 120" aria-hidden="true"><ellipse cx="100" cy="104" rx="84" ry="8" fill="#000" opacity=".28" filter="url(#softS)"/><rect x="16" y="64" width="168" height="30" rx="15" fill="url(#gAmber)"/><path d="M20 66c30-8 130-8 160 0v10H20Z" fill="#6b3c22"/><path d="M26 62c40 6 110 6 148 0" stroke="#7cbf4a" stroke-width="7" stroke-linecap="round"/><path d="M40 60c30 4 90 4 120 0" stroke="#fff4dc" stroke-width="5" stroke-linecap="round" stroke-dasharray="14 10"/><rect x="16" y="34" width="168" height="28" rx="14" fill="url(#gGold)"/><g fill="#fff3d0"><ellipse cx="60" cy="42" rx="5" ry="2"/><ellipse cx="100" cy="40" rx="5" ry="2"/><ellipse cx="140" cy="43" rx="5" ry="2"/></g></svg><div><h4>Pepito mixto</h4><p>Bocadillo generoso de carnes a la plancha; hay versión grande.</p></div></li><li><svg viewBox="0 0 200 120" aria-hidden="true"><ellipse cx="100" cy="106" rx="72" ry="7" fill="#000" opacity=".28" filter="url(#softS)"/><path d="M30 60h140c0 30-30 46-70 46S30 90 30 60Z" fill="url(#gBowl)"/><ellipse cx="100" cy="60" rx="70" ry="14" fill="#e6b85c"/><circle cx="74" cy="58" r="8" fill="#f6d58a"/><path d="M104 54c10-4 20-2 26 4-8 4-18 4-26-4Z" fill="#7cbf4a"/><rect x="90" y="56" width="16" height="10" rx="4" fill="#fff4dc"/><path d="M78 40c-6-8 6-12 0-20M100 38c-6-8 6-12 0-20M122 40c-6-8 6-12 0-20" stroke="#5b665f" stroke-width="3" fill="none" stroke-linecap="round" opacity=".5"/></svg><div><h4>Sancocho</h4><p>Sopa contundente, de las que reconfortan.</p></div></li></ul>
   <p class="also">También en las fotos de los clientes: <span>Picada</span><span>Hamburguesa</span><span>Perro caliente</span><span>Pulled pork</span><span>Cerveza</span><span>Té frío</span></p>
  </div>
 </section>
@@ -270,9 +323,10 @@ body::before{content:"";position:fixed;inset:0;z-index:40;pointer-events:none;op
 <section class="band" id="opiniones">
  <div class="wrap">
   <h2>No lo decimos nosotros</h2>
+  <p class="avg">4,9 de media en 5.485 reseñas de Google.</p>
   <figure class="pull" lang="en"><blockquote style="margin:0"><p><span class="scrib">The best arepas in Seville!</span> Amazing place, amazing food and amazing staff, she was super friendly and made everything to we feel comfortable!! We will come back again for sure, many thanks!</p></blockquote><figcaption class="who">Ricardo Cesidio<small>Reseña en Google Maps</small></figcaption></figure>
   <div class="quiet"><figure style="margin:0"><blockquote><p>Ojo al PEPITO MIXTO GRANDE....Buuuenísimo estaba😋🤩. El camarero que nos ha atendido muuy profesional. GRACIAS JASON</p></blockquote><figcaption class="who">Cliente en Google Maps<small>Reseña reciente</small></figcaption></figure><figure style="margin:0" lang="en"><blockquote><p>Most reviews I write are detailed and elaborate, but the food here leaves me utterly speechless. It's truly indescribable! And the service we received from Ricardo was so WELCOMING and sincere. I wholeheartedly give it FIVE STARS!</p></blockquote><figcaption class="who">Joy E. Glenn<small>Local Guide · Reseña en Google Maps</small></figcaption></figure></div>
-  <p class="src">Reseñas copiadas tal cual de Google Maps.</p>
+  <p class="src">Copiadas tal cual de Google Maps, sin retoques.</p>
  </div>
 </section>
 
@@ -283,23 +337,27 @@ body::before{content:"";position:fixed;inset:0;z-index:40;pointer-events:none;op
    <div class="panel">
     <h3>Horario</h3>
     <div class="clock"><span class="disp">00:00</span><span>hora de cierre</span></div>
-    <p>Comer aquí, para llevar o entrega sin contacto.</p>
-    <p class="note">El cierre a medianoche es el dato publicado en Google Maps. Los horarios pueden variar según el día o en festivos: confírmalo llamando o en la <a href="https://www.google.com/maps/search/?api=1&amp;query=%C3%81VILA%20BAR%2C%20C.%20Victoria%20Kent%203%2C%20Sevilla" target="_blank" rel="noopener">ficha de Google Maps</a>.</p>
+    
+    <p class="note">Cerramos a medianoche, según Google Maps. Algún día o en festivos puede cambiar: si vienes tarde, mejor llama antes o mira la <a href="https://www.google.com/maps/search/?api=1&amp;query=%C3%81VILA%20BAR%2C%20C.%20Victoria%20Kent%203%2C%20Sevilla" target="_blank" rel="noopener">ficha de Google Maps</a>.</p>
     <p style="margin-top:22px"><a class="btn b-y" href="tel:+34641552438"><svg aria-hidden="true"><use href="#phone"/></svg>Llamar al 641 55 24 38</a></p>
    </div>
    <div class="mapcard">
     <p class="pin-note hand" aria-hidden="true">¡aquí estamos!</p>
     <svg class="map" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-     <rect width="600" height="400" fill="#123f33"/>
-     <g stroke="#1d5a49" stroke-width="18" fill="none" stroke-linecap="round"><path d="M-20 120 620 60"/><path d="M80 -20 160 420"/><path d="M-20 300 620 250"/><path d="M420 -20 380 420"/></g>
-     <g stroke="#2a705b" stroke-width="7" fill="none"><path d="M-20 200 620 170"/><path d="M260 -20 290 420"/><path d="M520 -20 560 420"/></g>
-     <path d="M300 176c0-26 20-46 44-46s44 20 44 46c0 34-44 78-44 78s-44-44-44-78Z" fill="#f0533a" transform="translate(-44 -40)"/>
-     <circle cx="300" cy="136" r="15" fill="#fff"/>
-     <ellipse cx="300" cy="218" rx="26" ry="7" fill="#000" opacity=".3"/>
+     <defs><linearGradient id="pinG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a5c"/><stop offset="1" stop-color="#a92a14"/></linearGradient><filter id="pinS"><feGaussianBlur stdDeviation="3"/></filter></defs>
+     <rect width="600" height="400" fill="#0f382d"/>
+     <rect x="-20" y="-20" width="120" height="72" rx="6" fill="#174a3b"/><rect x="-11" y="-11" width="19" height="27" fill="#0b2b22" opacity=".55"/><rect x="-14" y="-14" width="19" height="27" fill="#245c4a"/><rect x="-11" y="22" width="19" height="27" fill="#0b2b22" opacity=".55"/><rect x="-14" y="19" width="19" height="27" fill="#245c4a"/><rect x="13" y="-11" width="15" height="27" fill="#0b2b22" opacity=".55"/><rect x="10" y="-14" width="15" height="27" fill="#245c4a"/><rect x="13" y="22" width="15" height="27" fill="#0b2b22" opacity=".55"/><rect x="10" y="19" width="15" height="27" fill="#245c4a"/><rect x="33" y="-11" width="28" height="27" fill="#0b2b22" opacity=".55"/><rect x="30" y="-14" width="28" height="27" fill="#245c4a"/><rect x="33" y="22" width="28" height="27" fill="#0b2b22" opacity=".55"/><rect x="30" y="19" width="28" height="27" fill="#245c4a"/><rect x="66" y="-11" width="13" height="27" fill="#0b2b22" opacity=".55"/><rect x="63" y="-14" width="13" height="27" fill="#245c4a"/><rect x="66" y="22" width="13" height="27" fill="#0b2b22" opacity=".55"/><rect x="63" y="19" width="13" height="27" fill="#245c4a"/><rect x="84" y="-11" width="10" height="27" fill="#0b2b22" opacity=".55"/><rect x="81" y="-14" width="10" height="27" fill="#245c4a"/><rect x="84" y="22" width="10" height="27" fill="#0b2b22" opacity=".55"/><rect x="81" y="19" width="10" height="27" fill="#245c4a"/><rect x="-20" y="88" width="120" height="108" rx="6" fill="#174a3b"/><rect x="-11" y="97" width="21" height="45" fill="#0b2b22" opacity=".55"/><rect x="-14" y="94" width="21" height="45" fill="#245c4a"/><rect x="-11" y="148" width="21" height="45" fill="#0b2b22" opacity=".55"/><rect x="-14" y="145" width="21" height="45" fill="#245c4a"/><rect x="15" y="97" width="13" height="45" fill="#0b2b22" opacity=".55"/><rect x="12" y="94" width="13" height="45" fill="#245c4a"/><rect x="15" y="148" width="13" height="45" fill="#0b2b22" opacity=".55"/><rect x="12" y="145" width="13" height="45" fill="#245c4a"/><rect x="32" y="97" width="24" height="45" fill="#0b2b22" opacity=".55"/><rect x="29" y="94" width="24" height="45" fill="#245c4a"/><rect x="32" y="148" width="24" height="45" fill="#0b2b22" opacity=".55"/><rect x="29" y="145" width="24" height="45" fill="#245c4a"/><rect x="61" y="97" width="12" height="45" fill="#0b2b22" opacity=".55"/><rect x="58" y="94" width="12" height="45" fill="#245c4a"/><rect x="61" y="148" width="12" height="45" fill="#0b2b22" opacity=".55"/><rect x="58" y="145" width="12" height="45" fill="#245c4a"/><rect x="78" y="97" width="16" height="45" fill="#0b2b22" opacity=".55"/><rect x="75" y="94" width="16" height="45" fill="#245c4a"/><rect x="78" y="148" width="16" height="45" fill="#0b2b22" opacity=".55"/><rect x="75" y="145" width="16" height="45" fill="#245c4a"/><rect x="-20" y="234" width="120" height="78" rx="6" fill="#174a3b"/><rect x="-11" y="243" width="13" height="30" fill="#0b2b22" opacity=".55"/><rect x="-14" y="240" width="13" height="30" fill="#245c4a"/><rect x="-11" y="279" width="13" height="30" fill="#0b2b22" opacity=".55"/><rect x="-14" y="276" width="13" height="30" fill="#245c4a"/><rect x="7" y="243" width="13" height="30" fill="#0b2b22" opacity=".55"/><rect x="4" y="240" width="13" height="30" fill="#245c4a"/><rect x="7" y="279" width="13" height="30" fill="#0b2b22" opacity=".55"/><rect x="4" y="276" width="13" height="30" fill="#245c4a"/><rect x="25" y="243" width="22" height="30" fill="#0b2b22" opacity=".55"/><rect x="22" y="240" width="22" height="30" fill="#245c4a"/><rect x="25" y="279" width="22" height="30" fill="#0b2b22" opacity=".55"/><rect x="22" y="276" width="22" height="30" fill="#245c4a"/><rect x="52" y="243" width="32" height="30" fill="#0b2b22" opacity=".55"/><rect x="49" y="240" width="32" height="30" fill="#245c4a"/><rect x="52" y="279" width="32" height="30" fill="#0b2b22" opacity=".55"/><rect x="49" y="276" width="32" height="30" fill="#245c4a"/><rect x="-20" y="348" width="120" height="72" rx="6" fill="#174a3b"/><rect x="-11" y="357" width="14" height="27" fill="#0b2b22" opacity=".55"/><rect x="-14" y="354" width="14" height="27" fill="#245c4a"/><rect x="-11" y="390" width="14" height="27" fill="#0b2b22" opacity=".55"/><rect x="-14" y="387" width="14" height="27" fill="#245c4a"/><rect x="8" y="357" width="17" height="27" fill="#0b2b22" opacity=".55"/><rect x="5" y="354" width="17" height="27" fill="#245c4a"/><rect x="8" y="390" width="17" height="27" fill="#0b2b22" opacity=".55"/><rect x="5" y="387" width="17" height="27" fill="#245c4a"/><rect x="30" y="357" width="27" height="27" fill="#0b2b22" opacity=".55"/><rect x="27" y="354" width="27" height="27" fill="#245c4a"/><rect x="30" y="390" width="27" height="27" fill="#0b2b22" opacity=".55"/><rect x="27" y="387" width="27" height="27" fill="#245c4a"/><rect x="62" y="357" width="32" height="27" fill="#0b2b22" opacity=".55"/><rect x="59" y="354" width="32" height="27" fill="#245c4a"/><rect x="62" y="390" width="32" height="27" fill="#0b2b22" opacity=".55"/><rect x="59" y="387" width="32" height="27" fill="#245c4a"/><rect x="140" y="-20" width="130" height="72" rx="6" fill="#174a3b"/><rect x="149" y="-11" width="26" height="27" fill="#0b2b22" opacity=".55"/><rect x="146" y="-14" width="26" height="27" fill="#245c4a"/><rect x="149" y="22" width="26" height="27" fill="#0b2b22" opacity=".55"/><rect x="146" y="19" width="26" height="27" fill="#245c4a"/><rect x="180" y="-11" width="21" height="27" fill="#0b2b22" opacity=".55"/><rect x="177" y="-14" width="21" height="27" fill="#245c4a"/><rect x="180" y="22" width="21" height="27" fill="#0b2b22" opacity=".55"/><rect x="177" y="19" width="21" height="27" fill="#245c4a"/><rect x="206" y="-11" width="36" height="27" fill="#0b2b22" opacity=".55"/><rect x="203" y="-14" width="36" height="27" fill="#245c4a"/><rect x="206" y="22" width="36" height="27" fill="#0b2b22" opacity=".55"/><rect x="203" y="19" width="36" height="27" fill="#245c4a"/><rect x="248" y="-11" width="12" height="27" fill="#0b2b22" opacity=".55"/><rect x="245" y="-14" width="12" height="27" fill="#245c4a"/><rect x="248" y="22" width="12" height="27" fill="#0b2b22" opacity=".55"/><rect x="245" y="19" width="12" height="27" fill="#245c4a"/><rect x="140" y="88" width="130" height="108" rx="6" fill="#174a3b"/><rect x="149" y="97" width="33" height="45" fill="#0b2b22" opacity=".55"/><rect x="146" y="94" width="33" height="45" fill="#245c4a"/><rect x="149" y="148" width="33" height="45" fill="#0b2b22" opacity=".55"/><rect x="146" y="145" width="33" height="45" fill="#245c4a"/><rect x="187" y="97" width="19" height="45" fill="#0b2b22" opacity=".55"/><rect x="184" y="94" width="19" height="45" fill="#245c4a"/><rect x="187" y="148" width="19" height="45" fill="#0b2b22" opacity=".55"/><rect x="184" y="145" width="19" height="45" fill="#245c4a"/><rect x="211" y="97" width="15" height="45" fill="#0b2b22" opacity=".55"/><rect x="208" y="94" width="15" height="45" fill="#245c4a"/><rect x="211" y="148" width="15" height="45" fill="#0b2b22" opacity=".55"/><rect x="208" y="145" width="15" height="45" fill="#245c4a"/><rect x="231" y="97" width="14" height="45" fill="#0b2b22" opacity=".55"/><rect x="228" y="94" width="14" height="45" fill="#245c4a"/><rect x="231" y="148" width="14" height="45" fill="#0b2b22" opacity=".55"/><rect x="228" y="145" width="14" height="45" fill="#245c4a"/><rect x="250" y="97" width="14" height="45" fill="#0b2b22" opacity=".55"/><rect x="247" y="94" width="14" height="45" fill="#245c4a"/><rect x="250" y="148" width="14" height="45" fill="#0b2b22" opacity=".55"/><rect x="247" y="145" width="14" height="45" fill="#245c4a"/><rect x="140" y="234" width="130" height="78" rx="10" fill="#1d5c45"/><g fill="#2c7a5a"><circle cx="237" cy="256" r="10"/><circle cx="219" cy="266" r="10"/><circle cx="161" cy="249" r="7"/><circle cx="223" cy="269" r="8"/><circle cx="214" cy="270" r="8"/><circle cx="234" cy="284" r="8"/><circle cx="212" cy="274" r="12"/><circle cx="228" cy="262" r="13"/><circle cx="167" cy="269" r="11"/><circle cx="170" cy="272" r="6"/><circle cx="222" cy="287" r="10"/><circle cx="243" cy="263" r="11"/><circle cx="214" cy="277" r="9"/><circle cx="239" cy="297" r="9"/></g><rect x="140" y="348" width="130" height="72" rx="6" fill="#174a3b"/><rect x="149" y="357" width="28" height="27" fill="#0b2b22" opacity=".55"/><rect x="146" y="354" width="28" height="27" fill="#245c4a"/><rect x="149" y="390" width="28" height="27" fill="#0b2b22" opacity=".55"/><rect x="146" y="387" width="28" height="27" fill="#245c4a"/><rect x="182" y="357" width="13" height="27" fill="#0b2b22" opacity=".55"/><rect x="179" y="354" width="13" height="27" fill="#245c4a"/><rect x="182" y="390" width="13" height="27" fill="#0b2b22" opacity=".55"/><rect x="179" y="387" width="13" height="27" fill="#245c4a"/><rect x="200" y="357" width="29" height="27" fill="#0b2b22" opacity=".55"/><rect x="197" y="354" width="29" height="27" fill="#245c4a"/><rect x="200" y="390" width="29" height="27" fill="#0b2b22" opacity=".55"/><rect x="197" y="387" width="29" height="27" fill="#245c4a"/><rect x="234" y="357" width="28" height="27" fill="#0b2b22" opacity=".55"/><rect x="231" y="354" width="28" height="27" fill="#245c4a"/><rect x="234" y="390" width="28" height="27" fill="#0b2b22" opacity=".55"/><rect x="231" y="387" width="28" height="27" fill="#245c4a"/><rect x="312" y="-20" width="138" height="72" rx="6" fill="#174a3b"/><rect x="321" y="-11" width="37" height="27" fill="#0b2b22" opacity=".55"/><rect x="318" y="-14" width="37" height="27" fill="#245c4a"/><rect x="321" y="22" width="37" height="27" fill="#0b2b22" opacity=".55"/><rect x="318" y="19" width="37" height="27" fill="#245c4a"/><rect x="363" y="-11" width="32" height="27" fill="#0b2b22" opacity=".55"/><rect x="360" y="-14" width="32" height="27" fill="#245c4a"/><rect x="363" y="22" width="32" height="27" fill="#0b2b22" opacity=".55"/><rect x="360" y="19" width="32" height="27" fill="#245c4a"/><rect x="400" y="-11" width="18" height="27" fill="#0b2b22" opacity=".55"/><rect x="397" y="-14" width="18" height="27" fill="#245c4a"/><rect x="400" y="22" width="18" height="27" fill="#0b2b22" opacity=".55"/><rect x="397" y="19" width="18" height="27" fill="#245c4a"/><rect x="424" y="-11" width="20" height="27" fill="#0b2b22" opacity=".55"/><rect x="421" y="-14" width="20" height="27" fill="#245c4a"/><rect x="424" y="22" width="20" height="27" fill="#0b2b22" opacity=".55"/><rect x="421" y="19" width="20" height="27" fill="#245c4a"/><rect x="312" y="88" width="138" height="108" rx="6" fill="#174a3b"/><rect x="321" y="97" width="28" height="45" fill="#0b2b22" opacity=".55"/><rect x="318" y="94" width="28" height="45" fill="#245c4a"/><rect x="321" y="148" width="28" height="45" fill="#0b2b22" opacity=".55"/><rect x="318" y="145" width="28" height="45" fill="#245c4a"/><rect x="354" y="97" width="12" height="45" fill="#0b2b22" opacity=".55"/><rect x="351" y="94" width="12" height="45" fill="#245c4a"/><rect x="354" y="148" width="12" height="45" fill="#0b2b22" opacity=".55"/><rect x="351" y="145" width="12" height="45" fill="#245c4a"/><rect x="371" y="97" width="23" height="45" fill="#0b2b22" opacity=".55"/><rect x="368" y="94" width="23" height="45" fill="#245c4a"/><rect x="371" y="148" width="23" height="45" fill="#0b2b22" opacity=".55"/><rect x="368" y="145" width="23" height="45" fill="#245c4a"/><rect x="399" y="97" width="15" height="45" fill="#0b2b22" opacity=".55"/><rect x="396" y="94" width="15" height="45" fill="#245c4a"/><rect x="399" y="148" width="15" height="45" fill="#0b2b22" opacity=".55"/><rect x="396" y="145" width="15" height="45" fill="#245c4a"/><rect x="419" y="97" width="14" height="45" fill="#0b2b22" opacity=".55"/><rect x="416" y="94" width="14" height="45" fill="#245c4a"/><rect x="419" y="148" width="14" height="45" fill="#0b2b22" opacity=".55"/><rect x="416" y="145" width="14" height="45" fill="#245c4a"/><rect x="438" y="97" width="6" height="45" fill="#0b2b22" opacity=".55"/><rect x="435" y="94" width="6" height="45" fill="#245c4a"/><rect x="438" y="148" width="6" height="45" fill="#0b2b22" opacity=".55"/><rect x="435" y="145" width="6" height="45" fill="#245c4a"/><rect x="312" y="234" width="138" height="78" rx="6" fill="#174a3b"/><rect x="321" y="243" width="31" height="30" fill="#0b2b22" opacity=".55"/><rect x="318" y="240" width="31" height="30" fill="#245c4a"/><rect x="321" y="279" width="31" height="30" fill="#0b2b22" opacity=".55"/><rect x="318" y="276" width="31" height="30" fill="#245c4a"/><rect x="357" y="243" width="14" height="30" fill="#0b2b22" opacity=".55"/><rect x="354" y="240" width="14" height="30" fill="#245c4a"/><rect x="357" y="279" width="14" height="30" fill="#0b2b22" opacity=".55"/><rect x="354" y="276" width="14" height="30" fill="#245c4a"/><rect x="376" y="243" width="17" height="30" fill="#0b2b22" opacity=".55"/><rect x="373" y="240" width="17" height="30" fill="#245c4a"/><rect x="376" y="279" width="17" height="30" fill="#0b2b22" opacity=".55"/><rect x="373" y="276" width="17" height="30" fill="#245c4a"/><rect x="399" y="243" width="21" height="30" fill="#0b2b22" opacity=".55"/><rect x="396" y="240" width="21" height="30" fill="#245c4a"/><rect x="399" y="279" width="21" height="30" fill="#0b2b22" opacity=".55"/><rect x="396" y="276" width="21" height="30" fill="#245c4a"/><rect x="425" y="243" width="19" height="30" fill="#0b2b22" opacity=".55"/><rect x="422" y="240" width="19" height="30" fill="#245c4a"/><rect x="425" y="279" width="19" height="30" fill="#0b2b22" opacity=".55"/><rect x="422" y="276" width="19" height="30" fill="#245c4a"/><rect x="312" y="348" width="138" height="72" rx="6" fill="#174a3b"/><rect x="321" y="357" width="13" height="27" fill="#0b2b22" opacity=".55"/><rect x="318" y="354" width="13" height="27" fill="#245c4a"/><rect x="321" y="390" width="13" height="27" fill="#0b2b22" opacity=".55"/><rect x="318" y="387" width="13" height="27" fill="#245c4a"/><rect x="339" y="357" width="23" height="27" fill="#0b2b22" opacity=".55"/><rect x="336" y="354" width="23" height="27" fill="#245c4a"/><rect x="339" y="390" width="23" height="27" fill="#0b2b22" opacity=".55"/><rect x="336" y="387" width="23" height="27" fill="#245c4a"/><rect x="367" y="357" width="25" height="27" fill="#0b2b22" opacity=".55"/><rect x="364" y="354" width="25" height="27" fill="#245c4a"/><rect x="367" y="390" width="25" height="27" fill="#0b2b22" opacity=".55"/><rect x="364" y="387" width="25" height="27" fill="#245c4a"/><rect x="397" y="357" width="34" height="27" fill="#0b2b22" opacity=".55"/><rect x="394" y="354" width="34" height="27" fill="#245c4a"/><rect x="397" y="390" width="34" height="27" fill="#0b2b22" opacity=".55"/><rect x="394" y="387" width="34" height="27" fill="#245c4a"/><rect x="436" y="357" width="8" height="27" fill="#0b2b22" opacity=".55"/><rect x="433" y="354" width="8" height="27" fill="#245c4a"/><rect x="436" y="390" width="8" height="27" fill="#0b2b22" opacity=".55"/><rect x="433" y="387" width="8" height="27" fill="#245c4a"/><rect x="490" y="-20" width="130" height="72" rx="6" fill="#174a3b"/><rect x="499" y="-11" width="33" height="27" fill="#0b2b22" opacity=".55"/><rect x="496" y="-14" width="33" height="27" fill="#245c4a"/><rect x="499" y="22" width="33" height="27" fill="#0b2b22" opacity=".55"/><rect x="496" y="19" width="33" height="27" fill="#245c4a"/><rect x="537" y="-11" width="18" height="27" fill="#0b2b22" opacity=".55"/><rect x="534" y="-14" width="18" height="27" fill="#245c4a"/><rect x="537" y="22" width="18" height="27" fill="#0b2b22" opacity=".55"/><rect x="534" y="19" width="18" height="27" fill="#245c4a"/><rect x="561" y="-11" width="22" height="27" fill="#0b2b22" opacity=".55"/><rect x="558" y="-14" width="22" height="27" fill="#245c4a"/><rect x="561" y="22" width="22" height="27" fill="#0b2b22" opacity=".55"/><rect x="558" y="19" width="22" height="27" fill="#245c4a"/><rect x="588" y="-11" width="20" height="27" fill="#0b2b22" opacity=".55"/><rect x="585" y="-14" width="20" height="27" fill="#245c4a"/><rect x="588" y="22" width="20" height="27" fill="#0b2b22" opacity=".55"/><rect x="585" y="19" width="20" height="27" fill="#245c4a"/><rect x="490" y="88" width="130" height="108" rx="6" fill="#174a3b"/><rect x="499" y="97" width="34" height="45" fill="#0b2b22" opacity=".55"/><rect x="496" y="94" width="34" height="45" fill="#245c4a"/><rect x="499" y="148" width="34" height="45" fill="#0b2b22" opacity=".55"/><rect x="496" y="145" width="34" height="45" fill="#245c4a"/><rect x="538" y="97" width="36" height="45" fill="#0b2b22" opacity=".55"/><rect x="535" y="94" width="36" height="45" fill="#245c4a"/><rect x="538" y="148" width="36" height="45" fill="#0b2b22" opacity=".55"/><rect x="535" y="145" width="36" height="45" fill="#245c4a"/><rect x="579" y="97" width="15" height="45" fill="#0b2b22" opacity=".55"/><rect x="576" y="94" width="15" height="45" fill="#245c4a"/><rect x="579" y="148" width="15" height="45" fill="#0b2b22" opacity=".55"/><rect x="576" y="145" width="15" height="45" fill="#245c4a"/><rect x="599" y="97" width="15" height="45" fill="#0b2b22" opacity=".55"/><rect x="596" y="94" width="15" height="45" fill="#245c4a"/><rect x="599" y="148" width="15" height="45" fill="#0b2b22" opacity=".55"/><rect x="596" y="145" width="15" height="45" fill="#245c4a"/><rect x="490" y="234" width="130" height="78" rx="6" fill="#174a3b"/><rect x="499" y="243" width="17" height="30" fill="#0b2b22" opacity=".55"/><rect x="496" y="240" width="17" height="30" fill="#245c4a"/><rect x="499" y="279" width="17" height="30" fill="#0b2b22" opacity=".55"/><rect x="496" y="276" width="17" height="30" fill="#245c4a"/><rect x="521" y="243" width="17" height="30" fill="#0b2b22" opacity=".55"/><rect x="518" y="240" width="17" height="30" fill="#245c4a"/><rect x="521" y="279" width="17" height="30" fill="#0b2b22" opacity=".55"/><rect x="518" y="276" width="17" height="30" fill="#245c4a"/><rect x="543" y="243" width="24" height="30" fill="#0b2b22" opacity=".55"/><rect x="540" y="240" width="24" height="30" fill="#245c4a"/><rect x="543" y="279" width="24" height="30" fill="#0b2b22" opacity=".55"/><rect x="540" y="276" width="24" height="30" fill="#245c4a"/><rect x="572" y="243" width="26" height="30" fill="#0b2b22" opacity=".55"/><rect x="569" y="240" width="26" height="30" fill="#245c4a"/><rect x="572" y="279" width="26" height="30" fill="#0b2b22" opacity=".55"/><rect x="569" y="276" width="26" height="30" fill="#245c4a"/><rect x="603" y="243" width="11" height="30" fill="#0b2b22" opacity=".55"/><rect x="600" y="240" width="11" height="30" fill="#245c4a"/><rect x="603" y="279" width="11" height="30" fill="#0b2b22" opacity=".55"/><rect x="600" y="276" width="11" height="30" fill="#245c4a"/><rect x="490" y="348" width="130" height="72" rx="6" fill="#174a3b"/><rect x="499" y="357" width="11" height="27" fill="#0b2b22" opacity=".55"/><rect x="496" y="354" width="11" height="27" fill="#245c4a"/><rect x="499" y="390" width="11" height="27" fill="#0b2b22" opacity=".55"/><rect x="496" y="387" width="11" height="27" fill="#245c4a"/><rect x="515" y="357" width="22" height="27" fill="#0b2b22" opacity=".55"/><rect x="512" y="354" width="22" height="27" fill="#245c4a"/><rect x="515" y="390" width="22" height="27" fill="#0b2b22" opacity=".55"/><rect x="512" y="387" width="22" height="27" fill="#245c4a"/><rect x="542" y="357" width="21" height="27" fill="#0b2b22" opacity=".55"/><rect x="539" y="354" width="21" height="27" fill="#245c4a"/><rect x="542" y="390" width="21" height="27" fill="#0b2b22" opacity=".55"/><rect x="539" y="387" width="21" height="27" fill="#245c4a"/><rect x="568" y="357" width="26" height="27" fill="#0b2b22" opacity=".55"/><rect x="565" y="354" width="26" height="27" fill="#245c4a"/><rect x="568" y="390" width="26" height="27" fill="#0b2b22" opacity=".55"/><rect x="565" y="387" width="26" height="27" fill="#245c4a"/><rect x="598" y="357" width="16" height="27" fill="#0b2b22" opacity=".55"/><rect x="595" y="354" width="16" height="27" fill="#245c4a"/><rect x="598" y="390" width="16" height="27" fill="#0b2b22" opacity=".55"/><rect x="595" y="387" width="16" height="27" fill="#245c4a"/>
+     <g stroke="#3c7d66" stroke-width="2" stroke-dasharray="8 8" fill="none" opacity=".7"><path d="M-20 214H620"/><path d="M291 -20V420"/></g>
+     <text x="270" y="206" text-anchor="end" fill="#cfe5da" font-family="Figtree,sans-serif" font-size="12" font-weight="600" letter-spacing=".5">C. Victoria Kent</text>
+     <ellipse cx="300" cy="218" rx="24" ry="7" fill="#000" opacity=".45" filter="url(#pinS)"/>
+     <path d="M300 214s-40-42-40-74a40 40 0 0 1 80 0c0 32-40 74-40 74Z" fill="url(#pinG)"/>
+     <path d="M276 128a26 26 0 0 1 22-18" stroke="#ffb8a6" stroke-width="5" stroke-linecap="round" fill="none" opacity=".7"/>
+     <circle cx="300" cy="140" r="14" fill="#fffaf0"/>
     </svg>
     <div class="addr">
      <address>C. Victoria Kent, 3, Loc 3B y 4A<br>41008 Sevilla<small>Plus Code: C27G+X3 Sevilla</small></address>
-     <a class="btn b-c" href="https://www.google.com/maps/dir/?api=1&amp;destination=%C3%81VILA%20BAR%2C%20C.%20Victoria%20Kent%203%2C%2041008%20Sevilla" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#pin"/></svg>Cómo llegar</a>
+     <div class="acts"><button type="button" class="btn b-l" id="copy" data-addr="C. Victoria Kent, 3, Loc 3B y 4A, 41008 Sevilla"><svg aria-hidden="true"><use href="#copyi"/></svg><span>Copiar dirección</span></button>
+     <a class="btn b-c" href="https://www.google.com/maps/dir/?api=1&amp;destination=%C3%81VILA%20BAR%2C%20C.%20Victoria%20Kent%203%2C%2041008%20Sevilla" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#pin"/></svg>Cómo llegar</a></div>
     </div>
    </div>
   </div>
@@ -317,15 +375,18 @@ body::before{content:"";position:fixed;inset:0;z-index:40;pointer-events:none;op
   <p class="fine">Valoración, horario y reseñas según Google Maps (diciembre de 2026); pueden cambiar.</p>
  </div>
 </footer>
+<div class="mbar" id="mbar" aria-label="Acciones rápidas"><a class="btn b-y" href="tel:+34641552438"><svg aria-hidden="true"><use href="#phone"/></svg>Llamar</a><a class="btn b-c" href="https://www.google.com/maps/dir/?api=1&amp;destination=%C3%81VILA%20BAR%2C%20C.%20Victoria%20Kent%203%2C%2041008%20Sevilla" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#pin"/></svg>Cómo llegar</a></div>
 
 <script>
 {
- const nav=document.getElementById('nav');
+ const nav=document.getElementById('nav'),mbar=document.getElementById('mbar'),cp=document.getElementById('copy');
+ cp.addEventListener('click',()=>{const t=cp.dataset.addr,lab=cp.querySelector('span');const done=ok=>{lab.textContent=ok?'¡Copiada!':t;cp.classList.toggle('ok',ok);setTimeout(()=>{lab.textContent='Copiar dirección';cp.classList.remove('ok')},2200)};
+  if(navigator.clipboard)navigator.clipboard.writeText(t).then(()=>done(true),()=>done(false));else done(false)});
  const reduce=matchMedia('(prefers-reduced-motion: reduce)');
  const items=[...document.querySelectorAll('[data-depth]')].map(el=>({el,d:+el.dataset.depth,sec:el.closest('header,section')}));
  let ticking=false,vh=innerHeight,scale=1,boxes=[];
  const measure=()=>{vh=innerHeight;scale=innerWidth<600?.6:1;boxes=items.map(i=>{const r=i.sec.getBoundingClientRect();return{top:r.top+scrollY,h:r.height}})};
- const frame=()=>{ticking=false;const y=scrollY;nav.classList.toggle('on',y>40);
+ const frame=()=>{ticking=false;const y=scrollY;nav.classList.toggle('on',y>40);mbar.classList.toggle('on',y>vh*.8);
   if(reduce.matches)return;
   items.forEach((it,k)=>{const b=boxes[k];if(y+vh<b.top-200||y>b.top+b.h+200)return;
    const off=it.sec.tagName==='HEADER'?y:(y+vh/2)-(b.top+b.h/2);
