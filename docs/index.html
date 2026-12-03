@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230d4a3a'/%3E%3Cpath d='M8 44 24 22l8 9 7-7 17 20Z' fill='%2337a374'/%3E%3Cellipse cx='32' cy='46' rx='20' ry='7' fill='%23f6c23e'/%3E%3Cpath d='M12 44h40' stroke='%23f0533a' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Gochi+Hand&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Ávila Bar","url":"https://dariocasaletti06-dot.github.io/avila-bar-sevilla/","image":"https://dariocasaletti06-dot.github.io/avila-bar-sevilla/og.png","servesCuisine":"Venezolana","priceRange":"10–20 €","telephone":"+34641552438","address":{"@type":"PostalAddress","streetAddress":"C. Victoria Kent, 3, Loc 3B y 4A","postalCode":"41008","addressLocality":"Sevilla","addressCountry":"ES"},"geo":{"@type":"GeoCoordinates","latitude":37.4148998,"longitude":-5.9748147},"hasMap":"https://www.google.com/maps/place/?q=%C3%81VILA+BAR+Sevilla","acceptsReservations":false}</script>
 <style>
 /* Brand tokens: see BRAND.md. Illustration fills inside SVG artwork are the only literal colours. */
@@ -29,7 +29,7 @@
  --c-coral:#c8381f;--c-coral-deep:#8f2412;
  --c-paper:#fffdf6;--c-ink:#172019;--c-muted:#4f5a53;--c-line:#e6dfca;--c-white:#fff;
  --c-veil:rgba(13,74,58,.94);--c-glass:rgba(255,255,255,.08);--c-glass-line:rgba(255,255,255,.2);
- --f-display:"Lilita One",Figtree,system-ui,sans-serif;--f-body:Figtree,system-ui,sans-serif;
+ --f-display:"Lilita One",Figtree,system-ui,sans-serif;--f-hand:"Gochi Hand","Comic Sans MS",cursive;--fs-hand:clamp(20px,2.2vw,26px);--f-body:Figtree,system-ui,sans-serif;
  --fs-hero:clamp(68px,13vw,148px);--fs-h2:clamp(34px,5vw,52px);--fs-h3:clamp(26px,3vw,34px);--fs-h4:24px;
  --fs-quote:clamp(26px,3.4vw,40px);--fs-lead:19px;--fs-body:17px;--fs-small:14px;--fs-tag:13px;
  --s-1:8px;--s-2:16px;--s-3:24px;--s-4:40px;--s-5:64px;--s-band:clamp(56px,8vw,112px);--s-edge:max(5vw,18px);
@@ -147,12 +147,31 @@ footer.site{background:var(--c-night);color:#d7e6dd;padding:48px var(--s-edge) 3
 .fgrid a{color:var(--c-white);font-weight:700}
 .fgrid p{margin:4px 0}
 .fine{margin-top:30px;font-size:13.5px;opacity:.85}
+
+/* human touches: paper grain, hand-cut edges, handwritten notes */
+body::before{content:"";position:fixed;inset:0;z-index:40;pointer-events:none;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.layer svg,.dish svg,.list svg{filter:url(#rough)}
+.arepa svg{filter:url(#rough) drop-shadow(0 24px 30px rgba(0,0,0,.35))}
+.hand{font-family:var(--f-hand);font-size:var(--fs-hand);line-height:1.15;font-weight:400}
+.sticker{position:absolute;right:clamp(-10px,4vw,60px);top:clamp(70px,11vh,110px);width:132px;aspect-ratio:1;border-radius:50%;background:var(--c-yellow);color:var(--c-green);display:grid;place-content:center;text-align:center;transform:rotate(-9deg);box-shadow:0 6px 0 var(--c-yellow-deep),0 14px 24px rgba(0,0,0,.25);z-index:4;text-decoration:none;transition:transform var(--t-ui) var(--ease)}
+.sticker:hover{transform:rotate(-3deg) scale(1.04)}
+.sticker b{font-family:var(--f-display);font-size:44px;line-height:.9;font-weight:400}
+.sticker span{font-family:var(--f-hand);font-size:18px;line-height:1.05}
+.note-arrow{position:absolute;z-index:4;left:calc(50% + min(26vw,250px));bottom:clamp(150px,24vh,230px);color:var(--c-white);display:flex;flex-direction:column;align-items:flex-start;gap:2px;transform:rotate(4deg);text-shadow:0 2px 6px rgba(0,0,0,.4)}
+.note-arrow svg{width:70px;height:60px;margin-left:-10px}
+.scrib{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 14' preserveAspectRatio='none'%3E%3Cpath d='M2 9C60 3 120 12 180 6s90 2 116-1' fill='none' stroke='%23c8381f' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E") bottom/100% 12px no-repeat;padding-bottom:8px}
+.pin-note{margin:0;position:absolute;z-index:2;left:calc(50% + 40px);top:30px;color:var(--c-yellow);transform:rotate(-6deg)}
+.signoff{color:var(--c-yellow);margin:12px 0 0}
+.pop{font-family:var(--f-hand);font-size:17px;font-weight:400;transform:rotate(-4deg);padding:2px 14px}
+@media(max-width:900px){.note-arrow{display:none}}
+@media(max-width:600px){.sticker{width:96px;right:14px;top:418px}.sticker b{font-size:32px}.sticker span{font-size:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}[data-depth]{transform:none!important}}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
  <defs>
+  <filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter>
   <symbol id="phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1Z"/></symbol>
   <symbol id="pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5Z"/></symbol>
   <symbol id="star" viewBox="0 0 24 24"><path fill="#f6c23e" d="m12 2 3 6.6 7.2.7-5.4 4.8 1.6 7.1L12 17.5l-6.4 3.7 1.6-7.1L1.8 9.3 9 8.6Z"/></symbol>
@@ -200,10 +219,12 @@ footer.site{background:var(--c-night);color:#d7e6dd;padding:48px var(--s-edge) 3
     <g fill="#9c5a14" opacity=".75"><ellipse cx="160" cy="104" rx="16" ry="6"/><ellipse cx="300" cy="86" rx="20" ry="7"/><ellipse cx="380" cy="116" rx="14" ry="5"/><ellipse cx="230" cy="128" rx="12" ry="4"/></g></g>
   </svg>
  </div>
+ <a class="sticker" href="#opiniones" aria-label="4,9 de 5 en Google, 5.485 reseñas"><b>4,9</b><span>en Google<br>5.485 reseñas</span></a>
+ <p class="note-arrow hand" aria-hidden="true">la arepa,<br>lo más pedido<svg viewBox="0 0 70 60"><path d="M8 6c18 4 36 18 30 40m0 0-9-8m9 8 7-10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></p>
  <div class="copy">
   <h1>Ávila <span>Bar</span></h1>
-  <p class="tag">Cocina venezolana en Sevilla</p>
-  <p class="meta"><span><b>4,9 ★</b> en Google · 5.485 reseñas</span><span>10–20 € por persona</span><span>Cierre a las 00:00</span></p>
+  <p class="tag">Cocina venezolana en la calle Victoria Kent, Sevilla</p>
+  <p class="meta"><span>10–20 € por persona</span><span>Para comer aquí o llevar</span><span>Cierre a las 00:00</span></p>
   <div class="cta">
    <a class="btn b-y" href="tel:+34641552438"><svg aria-hidden="true"><use href="#phone"/></svg>641 55 24 38</a>
    <a class="btn b-o" href="https://www.google.com/maps/dir/?api=1&amp;destination=%C3%81VILA%20BAR%2C%20C.%20Victoria%20Kent%203%2C%2041008%20Sevilla" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#pin"/></svg>Cómo llegar</a>
@@ -215,8 +236,8 @@ footer.site{background:var(--c-night);color:#d7e6dd;padding:48px var(--s-edge) 3
 <section class="band" id="nosotros">
  <div class="wrap about">
   <div>
-   <h2>Un pedazo de Venezuela, a la plancha</h2>
-   <p>Arepas recién hechas, patacones, cachapas y empanadas en un local informal y lleno de color, pensado para cenar con calma, picar con amigos o llevarte la comida a casa. Para quien busca algo distinto a las tapas de siempre.</p>
+   <h2>Aquí se viene a comer arepas</h2>
+   <p>Y cachapas, patacones, empanadas, algún pepito… Es un sitio informal y con mucho color: para cenar sin prisa, picar con amigos o pedir para llevar. Si te apetece algo distinto a las tapas de siempre, ya sabes dónde estamos.</p>
    <ul class="chips" aria-label="Servicios">
     <li><svg aria-hidden="true"><use href="#check"/></svg>Para comer aquí</li>
     <li><svg aria-hidden="true"><use href="#check"/></svg>Para llevar</li>
@@ -238,9 +259,9 @@ footer.site{background:var(--c-night);color:#d7e6dd;padding:48px var(--s-edge) 3
  <svg class="kern" data-depth="0.25" style="left:-60px;top:-30px;width:200px" viewBox="0 0 100 100" aria-hidden="true"><g fill="#e9a52c"><ellipse cx="30" cy="30" rx="10" ry="13"/><ellipse cx="55" cy="22" rx="9" ry="12"/><ellipse cx="70" cy="60" rx="11" ry="14"/><ellipse cx="35" cy="70" rx="8" ry="11"/></g></svg>
  <svg class="kern" data-depth="-0.2" style="right:-30px;bottom:80px;width:260px" viewBox="0 0 100 100" aria-hidden="true"><path fill="#37a374" opacity=".35" d="M10 90C20 40 60 10 95 5 70 30 50 60 10 90Z"/></svg>
  <div class="wrap">
-  <h2>Los favoritos de la casa</h2>
-  <p class="lead">Lo que más se pide y más se nombra en las reseñas. La carta completa y los precios, en el local.</p>
-  <div class="feat"><article class="dish"><svg viewBox="0 0 200 120" aria-hidden="true"><ellipse cx="100" cy="104" rx="74" ry="8" fill="#000" opacity=".12"/><path d="M30 78c0-12 32-20 70-20s70 8 70 20v8c0 12-32 18-70 18s-70-6-70-18Z" fill="#d98c1f"/><path d="M34 70c14-10 40-14 66-14s52 4 66 14c-14 6-40 10-66 10s-52-4-66-10Z" fill="#3b2418"/><path d="M70 62c10-6 26-6 34 0-10 4-24 4-34 0Z" fill="#fff4dc"/><path d="M110 60c10-8 28-8 38 0-10 4-28 4-38 0Z" fill="#7cbf4a"/><path d="M32 48c0-12 30-22 68-22s68 10 68 22v6c0 10-30 16-68 16s-68-6-68-16Z" fill="#f6c23e"/><path d="M60 36c14-5 30-7 40-7" stroke="#ffe7a3" stroke-width="5" stroke-linecap="round"/></svg><div><span class="pop">Popular en Google</span><h3>Arepas</h3><p>Pan de maíz a la plancha, abierto y bien relleno.</p></div></article><article class="dish"><svg viewBox="0 0 200 120" aria-hidden="true"><ellipse cx="100" cy="102" rx="70" ry="8" fill="#000" opacity=".12"/><ellipse cx="100" cy="78" rx="66" ry="22" fill="#c98a24"/><ellipse cx="100" cy="72" rx="66" ry="22" fill="#e9b949"/><g fill="#a76a14" opacity=".6"><path d="M50 70h100M56 60h88M58 82h84" stroke="#a76a14" stroke-width="3"/></g><path d="M64 64c12-8 30-10 40-4-10 8-30 10-40 4Z" fill="#7a3d22"/><path d="M104 58c14-6 30-4 36 4-12 6-28 6-36-4Z" fill="#fff4dc"/><circle cx="88" cy="76" r="7" fill="#c0392b"/><path d="M112 78c8-4 18-4 24 0" stroke="#7cbf4a" stroke-width="6" stroke-linecap="round"/></svg><div><span class="pop">Popular en Google</span><h3>Patacones</h3><p>Plátano verde aplastado y frito, crujiente, como base para cargar.</p></div></article></div>
+  <h2>Lo que más sale de la plancha</h2>
+  <p class="lead">Lo más pedido y lo que más se repite en las reseñas. La carta completa, con precios, la tienes en el local.</p>
+  <div class="feat"><article class="dish"><svg viewBox="0 0 200 120" aria-hidden="true"><ellipse cx="100" cy="104" rx="74" ry="8" fill="#000" opacity=".12"/><path d="M30 78c0-12 32-20 70-20s70 8 70 20v8c0 12-32 18-70 18s-70-6-70-18Z" fill="#d98c1f"/><path d="M34 70c14-10 40-14 66-14s52 4 66 14c-14 6-40 10-66 10s-52-4-66-10Z" fill="#3b2418"/><path d="M70 62c10-6 26-6 34 0-10 4-24 4-34 0Z" fill="#fff4dc"/><path d="M110 60c10-8 28-8 38 0-10 4-28 4-38 0Z" fill="#7cbf4a"/><path d="M32 48c0-12 30-22 68-22s68 10 68 22v6c0 10-30 16-68 16s-68-6-68-16Z" fill="#f6c23e"/><path d="M60 36c14-5 30-7 40-7" stroke="#ffe7a3" stroke-width="5" stroke-linecap="round"/></svg><div><span class="pop">★ popular en Google</span><h3>Arepas</h3><p>Pan de maíz a la plancha, abierto y bien relleno.</p></div></article><article class="dish"><svg viewBox="0 0 200 120" aria-hidden="true"><ellipse cx="100" cy="102" rx="70" ry="8" fill="#000" opacity=".12"/><ellipse cx="100" cy="78" rx="66" ry="22" fill="#c98a24"/><ellipse cx="100" cy="72" rx="66" ry="22" fill="#e9b949"/><g fill="#a76a14" opacity=".6"><path d="M50 70h100M56 60h88M58 82h84" stroke="#a76a14" stroke-width="3"/></g><path d="M64 64c12-8 30-10 40-4-10 8-30 10-40 4Z" fill="#7a3d22"/><path d="M104 58c14-6 30-4 36 4-12 6-28 6-36-4Z" fill="#fff4dc"/><circle cx="88" cy="76" r="7" fill="#c0392b"/><path d="M112 78c8-4 18-4 24 0" stroke="#7cbf4a" stroke-width="6" stroke-linecap="round"/></svg><div><span class="pop">★ popular en Google</span><h3>Patacones</h3><p>Plátano verde aplastado y frito, crujiente, como base para cargar.</p></div></article></div>
 <ul class="list"><li><svg viewBox="0 0 200 120" aria-hidden="true"><ellipse cx="100" cy="104" rx="74" ry="8" fill="#000" opacity=".12"/><path d="M28 96c0-40 32-70 72-70s72 30 72 70Z" fill="#e9a52c"/><path d="M28 96c0-40 32-70 72-70s72 30 72 70c-20 4-124 4-144 0Z" fill="#f6c23e"/><path d="M28 96h144" stroke="#c9861c" stroke-width="8" stroke-dasharray="6 6" stroke-linecap="round"/><path d="M64 50c10-10 24-14 36-14" stroke="#ffe7a3" stroke-width="6" stroke-linecap="round" fill="none"/></svg><div><h4>Empanadas</h4><p>Masa de maíz dorada, cerrada a mano y frita al momento.</p></div></li><li><svg viewBox="0 0 200 120" aria-hidden="true"><ellipse cx="100" cy="104" rx="76" ry="8" fill="#000" opacity=".12"/><path d="M26 92c10-46 50-70 100-62 30 5 46 26 48 62Z" fill="#f2b33a"/><path d="M30 92c4-14 20-22 40-22h104v22Z" fill="#fff6e0"/><path d="M26 92c10-46 50-70 100-62" stroke="#c9861c" stroke-width="4" fill="none"/><g fill="#d98c1f" opacity=".7"><circle cx="80" cy="52" r="4"/><circle cx="110" cy="44" r="5"/><circle cx="140" cy="56" r="4"/><circle cx="96" cy="66" r="3"/></g></svg><div><h4>Cachapas</h4><p>Tortita dulce de maíz tierno, doblada sobre queso.</p></div></li><li><svg viewBox="0 0 200 120" aria-hidden="true"><ellipse cx="100" cy="104" rx="84" ry="8" fill="#000" opacity=".12"/><rect x="16" y="64" width="168" height="30" rx="15" fill="#d98c1f"/><path d="M20 66c30-8 130-8 160 0v10H20Z" fill="#6b3c22"/><path d="M26 62c40 6 110 6 148 0" stroke="#7cbf4a" stroke-width="7" stroke-linecap="round"/><path d="M40 60c30 4 90 4 120 0" stroke="#fff4dc" stroke-width="5" stroke-linecap="round" stroke-dasharray="14 10"/><rect x="16" y="34" width="168" height="28" rx="14" fill="#f2b33a"/><g fill="#fff3d0"><ellipse cx="60" cy="42" rx="5" ry="2"/><ellipse cx="100" cy="40" rx="5" ry="2"/><ellipse cx="140" cy="43" rx="5" ry="2"/></g></svg><div><h4>Pepito mixto</h4><p>Bocadillo generoso de carnes a la plancha; hay versión grande.</p></div></li><li><svg viewBox="0 0 200 120" aria-hidden="true"><ellipse cx="100" cy="106" rx="72" ry="7" fill="#000" opacity=".12"/><path d="M30 60h140c0 30-30 46-70 46S30 90 30 60Z" fill="#0d4a3a"/><ellipse cx="100" cy="60" rx="70" ry="14" fill="#e6b85c"/><circle cx="74" cy="58" r="8" fill="#f6d58a"/><path d="M104 54c10-4 20-2 26 4-8 4-18 4-26-4Z" fill="#7cbf4a"/><rect x="90" y="56" width="16" height="10" rx="4" fill="#fff4dc"/><path d="M78 40c-6-8 6-12 0-20M100 38c-6-8 6-12 0-20M122 40c-6-8 6-12 0-20" stroke="#5b665f" stroke-width="3" fill="none" stroke-linecap="round" opacity=".5"/></svg><div><h4>Sancocho</h4><p>Sopa contundente y casera, de las que reconfortan.</p></div></li></ul>
   <p class="also">También en las fotos de los clientes: <span>Picada</span><span>Hamburguesa</span><span>Perro caliente</span><span>Pulled pork</span><span>Cerveza</span><span>Té frío</span></p>
  </div>
@@ -248,8 +269,8 @@ footer.site{background:var(--c-night);color:#d7e6dd;padding:48px var(--s-edge) 3
 
 <section class="band" id="opiniones">
  <div class="wrap">
-  <h2>Lo que dicen quienes ya vinieron</h2>
-  <figure class="pull" lang="en"><blockquote style="margin:0"><p>The best arepas in Seville! Amazing place, amazing food and amazing staff, she was super friendly and made everything to we feel comfortable!! We will come back again for sure, many thanks!</p></blockquote><figcaption class="who">Ricardo Cesidio<small>Reseña en Google Maps</small></figcaption></figure>
+  <h2>No lo decimos nosotros</h2>
+  <figure class="pull" lang="en"><blockquote style="margin:0"><p><span class="scrib">The best arepas in Seville!</span> Amazing place, amazing food and amazing staff, she was super friendly and made everything to we feel comfortable!! We will come back again for sure, many thanks!</p></blockquote><figcaption class="who">Ricardo Cesidio<small>Reseña en Google Maps</small></figcaption></figure>
   <div class="quiet"><figure style="margin:0"><blockquote><p>Ojo al PEPITO MIXTO GRANDE....Buuuenísimo estaba😋🤩. El camarero que nos ha atendido muuy profesional. GRACIAS JASON</p></blockquote><figcaption class="who">Cliente en Google Maps<small>Reseña reciente</small></figcaption></figure><figure style="margin:0" lang="en"><blockquote><p>Most reviews I write are detailed and elaborate, but the food here leaves me utterly speechless. It's truly indescribable! And the service we received from Ricardo was so WELCOMING and sincere. I wholeheartedly give it FIVE STARS!</p></blockquote><figcaption class="who">Joy E. Glenn<small>Local Guide · Reseña en Google Maps</small></figcaption></figure></div>
   <p class="src">Reseñas copiadas tal cual de Google Maps.</p>
  </div>
@@ -257,7 +278,7 @@ footer.site{background:var(--c-night);color:#d7e6dd;padding:48px var(--s-edge) 3
 
 <section class="band visit" id="visitanos">
  <div class="wrap">
-  <h2>Ven a vernos</h2>
+  <h2>Pásate a vernos</h2>
   <div class="vgrid">
    <div class="panel">
     <h3>Horario</h3>
@@ -267,6 +288,7 @@ footer.site{background:var(--c-night);color:#d7e6dd;padding:48px var(--s-edge) 3
     <p style="margin-top:22px"><a class="btn b-y" href="tel:+34641552438"><svg aria-hidden="true"><use href="#phone"/></svg>Llamar al 641 55 24 38</a></p>
    </div>
    <div class="mapcard">
+    <p class="pin-note hand" aria-hidden="true">¡aquí estamos!</p>
     <svg class="map" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
      <rect width="600" height="400" fill="#123f33"/>
      <g stroke="#1d5a49" stroke-width="18" fill="none" stroke-linecap="round"><path d="M-20 120 620 60"/><path d="M80 -20 160 420"/><path d="M-20 300 620 250"/><path d="M420 -20 380 420"/></g>
@@ -288,7 +310,7 @@ footer.site{background:var(--c-night);color:#d7e6dd;padding:48px var(--s-edge) 3
 <footer class="site">
  <div class="wrap">
   <div class="fgrid">
-   <div><a class="logo" href="#inicio"><svg aria-hidden="true"><use href="#mark"/></svg>Ávila Bar</a><p style="margin-top:10px">Restaurante venezolano · Sevilla</p></div>
+   <div><a class="logo" href="#inicio"><svg aria-hidden="true"><use href="#mark"/></svg>Ávila Bar</a><p style="margin-top:10px">Restaurante venezolano · Sevilla</p><p class="signoff hand">¡Nos vemos en la Victoria Kent!</p></div>
    <div><p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%C3%81VILA%20BAR%2C%20C.%20Victoria%20Kent%203%2C%2041008%20Sevilla" target="_blank" rel="noopener">C. Victoria Kent, 3, Loc 3B y 4A, 41008 Sevilla</a></p><p>Teléfono: <a href="tel:+34641552438">641 55 24 38</a></p></div>
    <div><p>Comer aquí · Para llevar · Entrega sin contacto</p><p>LGBTQ+ friendly</p></div>
   </div>
