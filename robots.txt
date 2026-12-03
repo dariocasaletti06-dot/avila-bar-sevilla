@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dariocasaletti06-dot.github.io/avila-bar-sevilla/sitemap.xml
