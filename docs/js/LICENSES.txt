@@ -1,3 +1,6 @@
 Third-party files in this folder:
 - gsap.min.js, ScrollTrigger.min.js: GSAP 3.15.1, GreenSock Standard no-charge license, https://gsap.com/standard-license
 - lenis.min.js, lenis.css: Lenis 1.3.30, MIT license, https://github.com/darkroomengineering/lenis
+
+Fonts in ../fonts/ (self-hosted, latin subset, from Google Fonts):
+Lilita One, Gochi Hand, Figtree: SIL Open Font License 1.1 (https://openfontlicense.org)

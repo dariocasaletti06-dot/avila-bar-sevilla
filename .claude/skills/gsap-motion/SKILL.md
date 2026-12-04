@@ -29,6 +29,7 @@ mm.add("(prefers-reduced-motion: no-preference)", () => {
 - One update loop only: if Lenis is present, drive it from `gsap.ticker` (see `lenis-smooth-scroll`) and remove any custom requestAnimationFrame scroll loops.
 - Call `ScrollTrigger.refresh()` after fonts/images change layout.
 - On a static site, load GSAP/ScrollTrigger/Lenis after the `load` event (idle callback), and skip them entirely when `prefers-reduced-motion: reduce`. Keep above-the-fold entrances in CSS so they don't wait for the library. Measured: Lighthouse performance 96 → 100, LCP 2.4 s → 1.1 s.
+- Measure before adding font preloads: on this site preloading two self-hosted fonts made mobile LCP worse (2.1 s → 2.6 s) because they competed with the page on slow 4G; `font-display: swap` without preload was better (CLS 0.003).
 - Anything a library animates must be visible in plain CSS: use `gsap.from()` so that no-JS and failed downloads show the final state.
 
 ## Expected check
